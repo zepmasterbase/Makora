@@ -1,0 +1,1771 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101D30">
+
+<title>MARKORA Marketplace | Business Products & Tools</title>
+<meta name="description" content="Discover business tools, startup resources, digital products and professional solutions on MARKORA Business Commerce.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy:#101D30;
+  --navy2:#172941;
+  --lime:#D6FF55;
+  --white:#fff;
+  --grey:#F4F6F8;
+  --muted:#718096;
+  --border:#E5E9EF;
+  --black:#17202C;
+  --green:#6F9410;
+  --radius:16px;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  font-family:'DM Sans',sans-serif;
+  background:#fff;
+  color:var(--black);
+  line-height:1.6;
+}
+
+a {
+  text-decoration:none;
+  color:inherit;
+}
+
+button,input,select {
+  font-family:inherit;
+}
+
+.container {
+  width:min(1160px,92%);
+  margin:auto;
+}
+
+.announcement {
+  background:var(--lime);
+  color:var(--navy);
+  text-align:center;
+  padding:9px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+
+header {
+  background:white;
+  border-bottom:1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.navbar {
+  height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:27px;
+  font-weight:700;
+  color:var(--navy);
+  letter-spacing:-1.5px;
+}
+
+.logo span {color:#8EBA18;}
+
+.logo small {
+  display:block;
+  font-family:'DM Sans',sans-serif;
+  font-size:9px;
+  letter-spacing:3px;
+  color:var(--muted);
+  margin-top:-6px;
+}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:23px;
+  font-size:12px;
+  font-weight:700;
+  color:#536174;
+}
+
+.nav-links a:hover {color:var(--green);}
+
+.nav-right {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.cart-button {
+  position:relative;
+  background:var(--navy);
+  color:white;
+  border:0;
+  border-radius:9px;
+  padding:12px 17px;
+  cursor:pointer;
+  font-size:12px;
+  font-weight:800;
+}
+
+.cart-count {
+  background:var(--lime);
+  color:var(--navy);
+  border-radius:20px;
+  padding:2px 6px;
+  margin-left:5px;
+}
+
+.menu-toggle {
+  display:none;
+  background:none;
+  border:0;
+  font-size:25px;
+  color:var(--navy);
+  cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+  background:var(--navy);
+  color:white;
+  padding:70px 0;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  align-items:center;
+  gap:45px;
+}
+
+.eyebrow {
+  color:var(--lime);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2px;
+  margin-bottom:17px;
+}
+
+.hero h1 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(40px,5vw,62px);
+  letter-spacing:-2.5px;
+  line-height:1.08;
+  margin-bottom:20px;
+}
+
+.hero h1 span {color:var(--lime);}
+
+.hero p {
+  color:#C1CCD9;
+  font-size:14px;
+  max-width:550px;
+  margin-bottom:25px;
+}
+
+.hero-search {
+  display:flex;
+  background:white;
+  padding:6px;
+  border-radius:10px;
+  max-width:540px;
+}
+
+.hero-search input {
+  flex:1;
+  border:0;
+  outline:0;
+  padding:12px;
+  min-width:0;
+  font-size:13px;
+}
+
+.hero-search button {
+  border:0;
+  background:var(--lime);
+  color:var(--navy);
+  font-weight:800;
+  padding:12px 19px;
+  border-radius:7px;
+  cursor:pointer;
+}
+
+.hero-visual {
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:22px;
+  padding:25px;
+}
+
+.visual-title {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:17px;
+  margin-bottom:17px;
+}
+
+.visual-row {
+  display:flex;
+  align-items:center;
+  gap:13px;
+  padding:14px;
+  background:rgba(255,255,255,.07);
+  border-radius:11px;
+  margin-bottom:10px;
+}
+
+.visual-icon {
+  width:42px;
+  height:42px;
+  background:rgba(214,255,85,.16);
+  display:grid;
+  place-items:center;
+  color:var(--lime);
+  border-radius:10px;
+  font-size:20px;
+}
+
+.visual-row strong {
+  display:block;
+  font-size:12px;
+}
+
+.visual-row small {
+  color:#B6C2D0;
+  font-size:10px;
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  border-bottom:1px solid var(--border);
+  padding:18px 0;
+}
+
+.trust-inner {
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+  color:#677486;
+  font-size:11px;
+  font-weight:700;
+}
+
+/* SECTION */
+
+section {padding:65px 0;}
+
+.section-heading {
+  margin-bottom:30px;
+}
+
+.section-label {
+  color:var(--green);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:2px;
+  margin-bottom:10px;
+}
+
+.section-heading h2 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(28px,4vw,39px);
+  line-height:1.15;
+  letter-spacing:-1px;
+  color:var(--navy);
+  margin-bottom:10px;
+}
+
+.section-heading p {
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* CATEGORIES */
+
+.category-grid {
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:13px;
+}
+
+.category {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:20px 14px;
+  text-align:center;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.category:hover,
+.category.active {
+  border-color:#B7D94A;
+  background:#F7FAEF;
+  transform:translateY(-3px);
+}
+
+.category-icon {
+  font-size:27px;
+  margin-bottom:8px;
+}
+
+.category strong {
+  display:block;
+  color:var(--navy);
+  font-size:11px;
+}
+
+/* PRODUCT AREA */
+
+.marketplace {
+  background:#F7F9FB;
+}
+
+.market-toolbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+}
+
+.results-count {
+  color:var(--muted);
+  font-size:12px;
+}
+
+.toolbar-right {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.toolbar-right input,
+.toolbar-right select {
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:11px 13px;
+  background:white;
+  outline:none;
+  font-size:12px;
+}
+
+.toolbar-right input {width:220px;}
+
+.product-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:17px;
+}
+
+.product-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:14px;
+  overflow:hidden;
+  transition:.2s;
+}
+
+.product-card:hover {
+  transform:translateY(-4px);
+  box-shadow:0 12px 30px rgba(16,29,48,.07);
+}
+
+.product-art {
+  height:165px;
+  display:grid;
+  place-items:center;
+  font-size:50px;
+  position:relative;
+  background:#E8EEF6;
+}
+
+.product-art.lime {background:#EDF5D9;}
+.product-art.blue {background:#E3EAF4;}
+.product-art.gold {background:#F3EDDD;}
+.product-art.grey {background:#EDF0F2;}
+.product-art.purple {background:#EEE9F6;}
+
+.product-tag {
+  position:absolute;
+  top:12px;
+  left:12px;
+  background:var(--lime);
+  color:var(--navy);
+  font-size:9px;
+  font-weight:800;
+  padding:5px 9px;
+  border-radius:20px;
+}
+
+.product-info {padding:15px;}
+
+.product-category {
+  color:#8190A1;
+  font-size:9px;
+  text-transform:uppercase;
+  font-weight:800;
+}
+
+.product-info h3 {
+  color:var(--navy);
+  font-family:'Space Grotesk',sans-serif;
+  font-size:14px;
+  line-height:1.35;
+  margin:7px 0;
+  min-height:38px;
+}
+
+.product-description {
+  color:var(--muted);
+  font-size:11px;
+  min-height:37px;
+  margin-bottom:13px;
+}
+
+.product-bottom {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:7px;
+}
+
+.price {
+  font-size:15px;
+  color:var(--navy);
+  font-weight:800;
+}
+
+.view-button {
+  border:0;
+  background:var(--navy);
+  color:white;
+  padding:9px 12px;
+  border-radius:7px;
+  font-size:10px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.view-button:hover {background:#314764;}
+
+.empty-state {
+  display:none;
+  text-align:center;
+  padding:55px 20px;
+  color:var(--muted);
+  background:white;
+  border-radius:14px;
+}
+
+/* SELLER BANNER */
+
+.seller-banner {
+  background:var(--lime);
+  padding:45px;
+  border-radius:20px;
+  display:grid;
+  grid-template-columns:1fr auto;
+  align-items:center;
+  gap:25px;
+}
+
+.seller-banner h2 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(27px,4vw,39px);
+  line-height:1.15;
+  color:var(--navy);
+  margin-bottom:12px;
+}
+
+.seller-banner p {
+  color:#4F5F27;
+  font-size:13px;
+  max-width:600px;
+}
+
+.seller-banner a {
+  background:var(--navy);
+  color:white;
+  padding:14px 20px;
+  border-radius:8px;
+  font-size:12px;
+  font-weight:800;
+  white-space:nowrap;
+}
+
+/* BENEFITS */
+
+.benefit-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.benefit {
+  border:1px solid var(--border);
+  padding:25px;
+  border-radius:14px;
+}
+
+.benefit-icon {
+  font-size:28px;
+  margin-bottom:12px;
+}
+
+.benefit h3 {
+  color:var(--navy);
+  font-family:'Space Grotesk',sans-serif;
+  font-size:16px;
+  margin-bottom:8px;
+}
+
+.benefit p {
+  color:var(--muted);
+  font-size:12px;
+}
+
+/* FOOTER */
+
+footer {
+  background:#0B1727;
+  color:white;
+  padding:55px 0 22px;
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr 1fr;
+  gap:30px;
+  margin-bottom:40px;
+}
+
+.footer-brand p {
+  color:#AAB7C6;
+  font-size:12px;
+  max-width:290px;
+  margin-top:18px;
+}
+
+.footer-col h4 {
+  color:var(--lime);
+  font-size:11px;
+  letter-spacing:1px;
+  margin-bottom:15px;
+}
+
+.footer-col a {
+  display:block;
+  color:#B8C3D0;
+  font-size:11px;
+  margin-bottom:10px;
+}
+
+.footer-col a:hover {color:var(--lime);}
+
+.footer-bottom {
+  border-top:1px solid rgba(255,255,255,.12);
+  padding-top:20px;
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  font-size:10px;
+  color:#8592A2;
+}
+
+/* CART DRAWER */
+
+.overlay {
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(5,13,25,.55);
+  z-index:200;
+}
+
+.overlay.show {display:block;}
+
+.cart-drawer {
+  position:fixed;
+  right:-440px;
+  top:0;
+  width:min(420px,100%);
+  height:100%;
+  background:white;
+  z-index:201;
+  padding:25px;
+  transition:.3s;
+  overflow-y:auto;
+}
+
+.cart-drawer.open {right:0;}
+
+.cart-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid var(--border);
+  padding-bottom:17px;
+  margin-bottom:20px;
+}
+
+.cart-header h2 {
+  font-family:'Space Grotesk',sans-serif;
+  color:var(--navy);
+}
+
+.close-cart {
+  border:0;
+  background:none;
+  font-size:25px;
+  cursor:pointer;
+}
+
+.cart-item {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:15px 0;
+  border-bottom:1px solid var(--border);
+}
+
+.cart-item strong {
+  display:block;
+  font-size:12px;
+  color:var(--navy);
+}
+
+.cart-item small {
+  color:var(--muted);
+  font-size:11px;
+}
+
+.quantity-controls {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-top:7px;
+}
+
+.quantity-controls button {
+  border:1px solid var(--border);
+  background:white;
+  border-radius:5px;
+  width:25px;
+  height:25px;
+  cursor:pointer;
+}
+
+.remove-item {
+  background:none;
+  border:0;
+  color:#B34C4C;
+  font-size:10px;
+  cursor:pointer;
+  margin-top:5px;
+}
+
+.cart-total {
+  margin-top:25px;
+  display:flex;
+  justify-content:space-between;
+  font-weight:800;
+  color:var(--navy);
+  font-size:17px;
+}
+
+.checkout-button {
+  display:block;
+  width:100%;
+  text-align:center;
+  background:var(--navy);
+  color:white;
+  border:0;
+  padding:15px;
+  border-radius:8px;
+  font-weight:800;
+  margin-top:20px;
+  cursor:pointer;
+}
+
+.cart-note {
+  color:var(--muted);
+  font-size:10px;
+  margin-top:12px;
+  text-align:center;
+}
+
+/* PRODUCT MODAL */
+
+.modal {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:300;
+  background:rgba(5,13,25,.7);
+  padding:20px;
+  align-items:center;
+  justify-content:center;
+}
+
+.modal.show {display:flex;}
+
+.modal-box {
+  background:white;
+  width:min(520px,100%);
+  max-height:90vh;
+  overflow:auto;
+  border-radius:17px;
+  padding:28px;
+  position:relative;
+}
+
+.modal-close {
+  position:absolute;
+  right:17px;
+  top:12px;
+  border:0;
+  background:none;
+  font-size:25px;
+  cursor:pointer;
+}
+
+.modal-art {
+  background:#EDF2F7;
+  height:150px;
+  display:grid;
+  place-items:center;
+  border-radius:12px;
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.modal-box h2 {
+  font-family:'Space Grotesk',sans-serif;
+  color:var(--navy);
+  font-size:23px;
+  margin-bottom:10px;
+}
+
+.modal-box p {
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:17px;
+}
+
+.modal-price {
+  color:var(--navy);
+  font-size:22px;
+  font-weight:800;
+  margin-bottom:18px;
+}
+
+.modal-add {
+  background:var(--navy);
+  color:white;
+  border:0;
+  border-radius:8px;
+  padding:14px 20px;
+  width:100%;
+  font-weight:800;
+  cursor:pointer;
+}
+
+@media(max-width:950px) {
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:76px;
+    left:0;
+    right:0;
+    background:white;
+    padding:20px 5%;
+    flex-direction:column;
+    align-items:flex-start;
+    border-bottom:1px solid var(--border);
+  }
+
+  .nav-links.open {display:flex;}
+
+  .menu-toggle {display:block;}
+
+  .hero-grid {grid-template-columns:1fr;}
+
+  .hero-visual {max-width:550px;}
+
+  .category-grid {grid-template-columns:repeat(3,1fr);}
+
+  .product-grid {grid-template-columns:repeat(2,1fr);}
+
+  .footer-grid {grid-template-columns:repeat(2,1fr);}
+}
+
+@media(max-width:600px) {
+  .navbar {height:70px;}
+  .logo {font-size:24px;}
+  .nav-links {top:70px;}
+
+  .hero {padding:55px 0;}
+
+  .hero h1 {font-size:43px;}
+
+  .hero-search button {padding:10px;}
+
+  section {padding:50px 0;}
+
+  .category-grid {grid-template-columns:repeat(2,1fr);}
+
+  .product-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+
+  .product-art {height:120px;font-size:38px;}
+
+  .product-info {padding:11px;}
+
+  .product-info h3 {font-size:12px;}
+
+  .product-description {font-size:10px;}
+
+  .product-bottom {align-items:flex-start;flex-direction:column;}
+
+  .view-button {width:100%;}
+
+  .toolbar-right {width:100%;}
+
+  .toolbar-right input {width:100%;}
+
+  .toolbar-right select {width:100%;}
+
+  .seller-banner {
+    padding:28px 22px;
+    grid-template-columns:1fr;
+  }
+
+  .seller-banner a {text-align:center;}
+
+  .benefit-grid {grid-template-columns:1fr;}
+
+  .footer-grid {grid-template-columns:1fr 1fr;}
+
+  .footer-brand {grid-column:1/-1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+  MARKORA BUSINESS COMMERCE · BUSINESS MOVES HERE.
+</div>
+
+<header>
+  <div class="container navbar">
+
+    <a href="index.html" class="logo">
+      MARKORA<span>.</span>
+      <small>BUSINESS COMMERCE</small>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="store.html">Marketplace</a>
+      <a href="services.html">Services</a>
+      <a href="startup-packages.html">Startup Packages</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="cart-button" onclick="openCart()">
+        🛒 Cart <span class="cart-count" id="cartCount">0</span>
+      </button>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="container hero-grid">
+
+    <div>
+      <div class="eyebrow">THE MARKORA MARKETPLACE</div>
+
+      <h1>
+        Everything your business needs. <span>One marketplace.</span>
+      </h1>
+
+      <p>
+        Discover business tools, digital products, startup resources
+        and professional solutions from businesses and independent sellers.
+        Find what you need to build, operate and grow.
+      </p>
+
+      <div class="hero-search">
+        <input type="text" id="heroSearch" placeholder="What does your business need?">
+        <button onclick="searchFromHero()">Search</button>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="visual-title">Explore business solutions</div>
+
+      <div class="visual-row">
+        <div class="visual-icon">🚀</div>
+        <div>
+          <strong>Startup Resources</strong>
+          <small>Build your business foundation</small>
+        </div>
+      </div>
+
+      <div class="visual-row">
+        <div class="visual-icon">📊</div>
+        <div>
+          <strong>Business Tools</strong>
+          <small>Work smarter and save time</small>
+        </div>
+      </div>
+
+      <div class="visual-row">
+        <div class="visual-icon">✦</div>
+        <div>
+          <strong>Marketing & Branding</strong>
+          <small>Grow your visibility</small>
+        </div>
+      </div>
+
+      <div class="visual-row">
+        <div class="visual-icon">◎</div>
+        <div>
+          <strong>Professional Services</strong>
+          <small>Connect with expertise</small>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="container trust-inner">
+    <span>✓ Business-focused resources</span>
+    <span>✓ Digital and physical product potential</span>
+    <span>✓ Independent sellers</span>
+    <span>✓ Built for entrepreneurs</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+
+<section>
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="section-label">SHOP BY CATEGORY</div>
+      <h2>What are you looking for?</h2>
+      <p>Explore solutions for every stage of your business journey.</p>
+    </div>
+
+    <div class="category-grid">
+
+      <button class="category active" data-category="all" onclick="filterCategory('all',this)">
+        <div class="category-icon">▦</div>
+        <strong>All Products</strong>
+      </button>
+
+      <button class="category" data-category="business" onclick="filterCategory('business',this)">
+        <div class="category-icon">🚀</div>
+        <strong>Business & Startups</strong>
+      </button>
+
+      <button class="category" data-category="marketing" onclick="filterCategory('marketing',this)">
+        <div class="category-icon">✦</div>
+        <strong>Marketing & Branding</strong>
+      </button>
+
+      <button class="category" data-category="finance" onclick="filterCategory('finance',this)">
+        <div class="category-icon">📊</div>
+        <strong>Finance & Accounting</strong>
+      </button>
+
+      <button class="category" data-category="sales" onclick="filterCategory('sales',this)">
+        <div class="category-icon">💬</div>
+        <strong>Sales & CRM</strong>
+      </button>
+
+      <button class="category" data-category="ecommerce" onclick="filterCategory('ecommerce',this)">
+        <div class="category-icon">🛒</div>
+        <strong>E-commerce</strong>
+      </button>
+
+      <button class="category" data-category="hr" onclick="filterCategory('hr',this)">
+        <div class="category-icon">👥</div>
+        <strong>HR & Admin</strong>
+      </button>
+
+      <button class="category" data-category="retail" onclick="filterCategory('retail',this)">
+        <div class="category-icon">🏪</div>
+        <strong>Retail & Restaurants</strong>
+      </button>
+
+      <button class="category" data-category="training" onclick="filterCategory('training',this)">
+        <div class="category-icon">🎓</div>
+        <strong>Courses & Training</strong>
+      </button>
+
+      <button class="category" data-category="productivity" onclick="filterCategory('productivity',this)">
+        <div class="category-icon">⚙️</div>
+        <strong>Productivity</strong>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="marketplace" id="products">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="section-label">DISCOVER PRODUCTS</div>
+      <h2>Business essentials.</h2>
+      <p>Practical resources to help you get more done.</p>
+    </div>
+
+    <div class="market-toolbar">
+
+      <div class="results-count" id="resultsCount">
+        Showing all products
+      </div>
+
+      <div class="toolbar-right">
+        <input
+          type="search"
+          id="productSearch"
+          placeholder="Search products..."
+          oninput="renderProducts()"
+        >
+
+        <select id="sortProducts" onchange="renderProducts()">
+          <option value="default">Sort: Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="az">Name: A to Z</option>
+        </select>
+      </div>
+
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="empty-state" id="emptyState">
+      <h3>No products found.</h3>
+      <p>Try another search or category.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SELLER -->
+
+<section>
+  <div class="container">
+
+    <div class="seller-banner">
+      <div>
+        <div class="section-label" style="color:#536D0D;">FOR BUSINESS OWNERS & SELLERS</div>
+        <h2>Have products businesses need?</h2>
+        <p>
+          Join the MARKORA marketplace and apply to list your business
+          products, digital resources and professional solutions.
+          Connect with customers looking for business essentials.
+        </p>
+      </div>
+
+      <a href="seller-apply.html">Become a Seller →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- BENEFITS -->
+
+<section>
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="section-label">WHY MARKORA</div>
+      <h2>More ways to move business forward.</h2>
+    </div>
+
+    <div class="benefit-grid">
+
+      <div class="benefit">
+        <div class="benefit-icon">🌍</div>
+        <h3>Business Without Borders</h3>
+        <p>
+          A marketplace designed to connect buyers and sellers
+          across markets as the platform expands.
+        </p>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">💡</div>
+        <h3>Practical Solutions</h3>
+        <p>
+          Discover tools, resources and services that address
+          real business needs.
+        </p>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">🤝</div>
+        <h3>Seller Opportunities</h3>
+        <p>
+          Give businesses and independent providers an opportunity
+          to bring their solutions to customers.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="color:white;">
+          MARKORA<span>.</span>
+          <small style="color:#AAB7C6;">BUSINESS COMMERCE</small>
+        </a>
+
+        <p>
+          Connecting entrepreneurs, startups and businesses
+          with products, services, expertise and opportunities.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Marketplace</h4>
+        <a href="store.html">All Products</a>
+        <a href="store.html">Business Tools</a>
+        <a href="store.html">Digital Products</a>
+        <a href="seller-apply.html">Become a Seller</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Business Support</h4>
+        <a href="services.html">Our Services</a>
+        <a href="startup-packages.html">Startup Packages</a>
+        <a href="book.html">Consultation</a>
+        <a href="about.html">About MARKORA</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="contact.html">Contact Us</a>
+        <a href="mailto:hello@studentstartupstudio.com">Email Us</a>
+        <a href="https://wa.me/27721526683" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="contact.html">Partnerships</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> MARKORA Business Commerce. All rights reserved.</span>
+      <span>
+        <a href="privacy.html">Privacy</a> ·
+        <a href="terms.html">Terms</a>
+      </span>
+    </div>
+
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<div class="cart-drawer" id="cartDrawer">
+
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <button class="close-cart" onclick="closeCart()">×</button>
+  </div>
+
+  <div id="cartItems"></div>
+
+  <div class="cart-total">
+    <span>Total</span>
+    <span id="cartTotal">R0</span>
+  </div>
+
+  <button class="checkout-button" onclick="checkout()">
+    Proceed to Checkout →
+  </button>
+
+  <p class="cart-note">
+    Checkout and payment availability depend on the connected store backend.
+  </p>
+
+</div>
+
+<!-- PRODUCT DETAILS MODAL -->
+
+<div class="modal" id="productModal" onclick="modalBackgroundClick(event)">
+  <div class="modal-box">
+
+    <button class="modal-close" onclick="closeModal()">×</button>
+
+    <div class="modal-art" id="modalArt">📦</div>
+
+    <div class="section-label" id="modalCategory">BUSINESS</div>
+
+    <h2 id="modalTitle">Product name</h2>
+
+    <p id="modalDescription"></p>
+
+    <div class="modal-price" id="modalPrice"></div>
+
+    <button class="modal-add" id="modalAddButton">
+      Add to Cart
+    </button>
+
+  </div>
+</div>
+
+<script>
+
+/* PRODUCT CATALOGUE */
+
+const products = [
+
+  {
+    id:"social",
+    name:"Social Media Business Kit",
+    category:"marketing",
+    categoryName:"Marketing & Branding",
+    price:299,
+    icon:"📱",
+    art:"lime",
+    tag:"Popular",
+    description:"A practical business social media resource kit designed to help businesses plan, organise and improve their online content."
+  },
+
+  {
+    id:"finance",
+    name:"Business Finance & Invoice Kit",
+    category:"finance",
+    categoryName:"Finance & Accounting",
+    price:249,
+    icon:"📊",
+    art:"blue",
+    tag:"Finance",
+    description:"Business finance and invoice templates to help organise income, expenses and basic business records."
+  },
+
+  {
+    id:"crm",
+    name:"Sales & CRM Toolkit",
+    category:"sales",
+    categoryName:"Sales & CRM",
+    price:399,
+    icon:"📈",
+    art:"gold",
+    tag:"Sales",
+    description:"A business sales toolkit to help organise customer information, follow-ups and sales activities."
+  },
+
+  {
+    id:"businessplan",
+    name:"Business Plan & Launch Kit",
+    category:"business",
+    categoryName:"Business & Startups",
+    price:399,
+    icon:"📋",
+    art:"lime",
+    tag:"Startup",
+    description:"A structured resource kit for planning a business idea and preparing for launch."
+  },
+
+  {
+    id:"ecommerce",
+    name:"E-commerce Starter Kit",
+    category:"ecommerce",
+    categoryName:"E-commerce",
+    price:499,
+    icon:"🛍️",
+    art:"purple",
+    tag:"Online Business",
+    description:"A practical resource pack covering online store planning, product listings and customer experience."
+  },
+
+  {
+    id:"branding",
+    name:"Branding & Logo Toolkit",
+    category:"marketing",
+    categoryName:"Marketing & Branding",
+    price:299,
+    icon:"✦",
+    art:"gold",
+    tag:"Branding",
+    description:"A brand planning and identity resource kit for new and growing businesses."
+  },
+
+  {
+    id:"hr",
+    name:"HR & Recruitment Toolkit",
+    category:"hr",
+    categoryName:"HR & Admin",
+    price:399,
+    icon:"👥",
+    art:"blue",
+    tag:"Management",
+    description:"Business administration and recruitment templates for organising people and workplace processes."
+  },
+
+  {
+    id:"retail",
+    name:"Restaurant & Retail Business Kit",
+    category:"retail",
+    categoryName:"Retail & Restaurants",
+    price:399,
+    icon:"🏪",
+    art:"grey",
+    tag:"Retail",
+    description:"Business planning resources for retail shops, restaurants and small operators."
+  },
+
+  {
+    id:"whatsapp",
+    name:"WhatsApp Business Sales Kit",
+    category:"sales",
+    categoryName:"Sales & CRM",
+    price:199,
+    icon:"💬",
+    art:"lime",
+    tag:"Customer Sales",
+    description:"A practical toolkit for organising customer conversations and improving WhatsApp business communication."
+  },
+
+  {
+    id:"pitch",
+    name:"Business Proposal & Pitch Deck Kit",
+    category:"business",
+    categoryName:"Business & Startups",
+    price:499,
+    icon:"🎯",
+    art:"purple",
+    tag:"Professional",
+    description:"A business proposal and presentation resource pack for explaining your business and presenting opportunities."
+  },
+
+  {
+    id:"productivity",
+    name:"Business Productivity Planner",
+    category:"productivity",
+    categoryName:"Productivity",
+    price:199,
+    icon:"⚙️",
+    art:"grey",
+    tag:"Productivity",
+    description:"A business organisation and planning resource to help manage priorities, tasks and goals."
+  },
+
+  {
+    id:"training",
+    name:"Small Business Learning Pack",
+    category:"training",
+    categoryName:"Courses & Training",
+    price:349,
+    icon:"🎓",
+    art:"blue",
+    tag:"Learning",
+    description:"A learning resource pack covering practical business fundamentals and entrepreneurial skills."
+  }
+
+];
+
+let selectedCategory = "all";
+let selectedProduct = null;
+
+const CART_KEY = "sss_cart";
+
+function money(amount) {
+  return "R" + Number(amount).toLocaleString("en-ZA",{
+    minimumFractionDigits:2,
+    maximumFractionDigits:2
+  });
+}
+
+function getCart() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
+    if (!Array.isArray(saved)) return [];
+
+    return saved.filter(item =>
+      item &&
+      typeof item.id === "string" &&
+      products.some(product => product.id === item.id) &&
+      Number.isInteger(Number(item.quantity)) &&
+      Number(item.quantity) > 0
+    ).map(item => ({
+      id:item.id,
+      quantity:Number(item.quantity)
+    }));
+
+  } catch(error) {
+    return [];
+  }
+}
+
+function saveCart(cart) {
+  localStorage.setItem(CART_KEY,JSON.stringify(cart));
+  updateCart();
+}
+
+/* DISPLAY PRODUCTS */
+
+function renderProducts() {
+
+  const search = document.getElementById("productSearch").value
+    .toLowerCase().trim();
+
+  const sort = document.getElementById("sortProducts").value;
+
+  let filtered = products.filter(product => {
+
+    const matchesCategory =
+      selectedCategory === "all" ||
+      product.category === selectedCategory;
+
+    const matchesSearch =
+      product.name.toLowerCase().includes(search) ||
+      product.description.toLowerCase().includes(search) ||
+      product.categoryName.toLowerCase().includes(search);
+
+    return matchesCategory && matchesSearch;
+
+  });
+
+  if(sort === "low") filtered.sort((a,b)=>a.price-b.price);
+  if(sort === "high") filtered.sort((a,b)=>b.price-a.price);
+  if(sort === "az") filtered.sort((a,b)=>a.name.localeCompare(b.name));
+
+  const grid = document.getElementById("productGrid");
+  const empty = document.getElementById("emptyState");
+
+  grid.innerHTML = "";
+
+  document.getElementById("resultsCount").textContent =
+    "Showing " + filtered.length + " product(s)";
+
+  empty.style.display = filtered.length ? "none" : "block";
+
+  filtered.forEach(product => {
+
+    const card = document.createElement("div");
+    card.className = "product-card";
+
+    card.innerHTML = `
+      <div class="product-art ${product.art}">
+        <span class="product-tag">${product.tag}</span>
+        ${product.icon}
+      </div>
+
+      <div class="product-info">
+        <div class="product-category">${product.categoryName}</div>
+        <h3>${product.name}</h3>
+        <p class="product-description">${product.description}</p>
+
+        <div class="product-bottom">
+          <span class="price">${money(product.price)}</span>
+          <button class="view-button" onclick="openProduct('${product.id}')">
+            View Details
+          </button>
+        </div>
+      </div>
+    `;
+
+    grid.appendChild(card);
+
+  });
+
+}
+
+function filterCategory(category,button) {
+
+  selectedCategory = category;
+
+  document.querySelectorAll(".category").forEach(item => {
+    item.classList.remove("active");
+  });
+
+  button.classList.add("active");
+
+  renderProducts();
+
+  document.getElementById("products").scrollIntoView({
+    behavior:"smooth"
+  });
+
+}
+
+function searchFromHero() {
+
+  const search = document.getElementById("heroSearch").value;
+
+  document.getElementById("productSearch").value = search;
+
+  selectedCategory = "all";
+
+  document.querySelectorAll(".category").forEach(item => {
+    item.classList.toggle(
+      "active",
+      item.dataset.category === "all"
+    );
+  });
+
+  renderProducts();
+
+  document.getElementById("products").scrollIntoView({
+    behavior:"smooth"
+  });
+
+}
+
+/* PRODUCT MODAL */
+
+function openProduct(id) {
+
+  const product = products.find(item => item.id === id);
+  if(!product) return;
+
+  selectedProduct = product;
+
+  document.getElementById("modalArt").textContent = product.icon;
+  document.getElementById("modalCategory").textContent = product.categoryName;
+  document.getElementById("modalTitle").textContent = product.name;
+  document.getElementById("modalDescription").textContent = product.description;
+  document.getElementById("modalPrice").textContent = money(product.price);
+
+  document.getElementById("productModal").classList.add("show");
+
+  document.getElementById("modalAddButton").onclick = function() {
+    addToCart(product.id);
+    closeModal();
+  };
+
+}
+
+function closeModal() {
+  document.getElementById("productModal").classList.remove("show");
+}
+
+function modalBackgroundClick(event) {
+  if(event.target.id === "productModal") closeModal();
+}
+
+/* CART */
+
+function addToCart(id) {
+
+  const product = products.find(item => item.id === id);
+  if(!product) return;
+
+  const cart = getCart();
+  const existing = cart.find(item => item.id === id);
+
+  if(existing) {
+    existing.quantity += 1;
+  } else {
+    cart.push({
+      id:id,
+      quantity:1
+    });
+  }
+
+  saveCart(cart);
+  openCart();
+
+}
+
+function updateQuantity(id,change) {
+
+  let cart = getCart();
+
+  const item = cart.find(item => item.id === id);
+
+  if(!item) return;
+
+  item.quantity += change;
+
+  cart = cart.filter(item => item.quantity > 0);
+
+  saveCart(cart);
+
+}
+
+function removeItem(id) {
+
+  const cart = getCart().filter(item => item.id !== id);
+
+  saveCart(cart);
+
+}
+
+function updateCart() {
+
+  const cart = getCart();
+
+  const count = cart.reduce((sum,item)=>sum+item.quantity,0);
+
+  document.getElementById("cartCount").textContent = count;
+
+  const container = document.getElementById("cartItems");
+
+  container.innerHTML = "";
+
+  let total = 0;
+
+  if(cart.length === 0) {
+
+    container.innerHTML = `
+      <div style="text-align:center;padding:40px 10px;color:#718096;">
+        <div style="font-size:40px;margin-bottom:10px;">🛒</div>
+        <strong>Your cart is empty.</strong>
+        <p style="font-size:12px;margin-top:8px;">
+          Discover products for your business.
+        </p>
+      </div>
+    `;
+
+  }
+
+  cart.forEach(item => {
+
+    const product = products.find(p => p.id === item.id);
+    if(!product) return;
+
+    total += product.price * item.quantity;
+
+    const row = document.createElement("div");
+    row.className = "cart-item";
+
+    row.innerHTML = `
+      <div>
+        <strong>${product.name}</strong>
+        <small>${money(product.price)} each</small>
+
+        <div class="quantity-controls">
+          <button onclick="updateQuantity('${product.id}',-1)">−</button>
+          <span>${item.quantity}</span>
+          <button onclick="updateQuantity('${product.id}',1)">+</button>
+        </div>
+
+        <button class="remove-item" onclick="removeItem('${product.id}')">
+          Remove
+        </button>
+      </div>
+
+      <strong>${money(product.price*item.quantity)}</strong>
+    `;
+
+    container.appendChild(row);
+
+  });
+
+  document.getElementById("cartTotal").textContent = money(total);
+
+}
+
+function openCart() {
+  updateCart();
+  document.getElementById("cartDrawer").classList.add("open");
+  document.getElementById("overlay").classList.add("show");
+}
+
+function closeCart() {
+  document.getElementById("cartDrawer").classList.remove("open");
+  document.getElementById("overlay").classList.remove("show");
+}
+
+function checkout() {
+
+  const cart = getCart();
+
+  if(cart.length === 0) {
+    alert("Your cart is empty. Add a product first.");
+    return;
+  }
+
+  /*
+    IMPORTANT:
+    checkout.html must use the same product IDs and prices
+    defined in this catalogue before live payments are enabled.
+  */
+
+  window.location.href = "checkout.html";
+
+}
+
+/* NAVIGATION */
+
+document.getElementById("menuToggle").addEventListener("click",function() {
+
+  const nav = document.getElementById("navLinks");
+
+  nav.classList.toggle("open");
+
+  this.textContent = nav.classList.contains("open") ? "✕" : "☰";
+
+});
+
+/* YEAR */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* INITIAL LOAD */
+
+renderProducts();
+updateCart();
+
+</script>
+
+</body>
+</html>
