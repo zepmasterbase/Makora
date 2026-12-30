@@ -1,0 +1,761 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout | MARKORA Business Commerce</title>
+<meta name="description" content="Complete your MARKORA marketplace order.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy:#101D30;
+  --navy2:#172941;
+  --lime:#D6FF55;
+  --white:#fff;
+  --grey:#EEF1F5;
+  --text:#253247;
+  --muted:#718096;
+  --border:#e1e6ed;
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+
+body {
+  font-family:'DM Sans',sans-serif;
+  background:#f7f9fc;
+  color:var(--text);
+  line-height:1.6;
+}
+
+a {text-decoration:none;color:inherit}
+button,input,select,textarea {font:inherit}
+
+.container {
+  width:min(1100px,92%);
+  margin:auto;
+}
+
+header {
+  background:var(--navy);
+  color:white;
+  padding:17px 0;
+}
+
+.nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:27px;
+  font-weight:700;
+  letter-spacing:-1.5px;
+}
+
+.logo span {color:var(--lime)}
+
+.nav a.back {
+  color:#e0e7ef;
+  font-size:14px;
+}
+
+.hero {
+  background:var(--navy);
+  color:white;
+  padding:45px 0 55px;
+}
+
+.hero h1 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(32px,5vw,45px);
+  letter-spacing:-1.5px;
+  margin-bottom:8px;
+}
+
+.hero p {
+  color:#c8d2df;
+  font-size:14px;
+}
+
+.checkout-layout {
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:25px;
+  align-items:start;
+  padding:45px 0 70px;
+}
+
+.panel {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:27px;
+  margin-bottom:20px;
+}
+
+.panel h2 {
+  font-family:'Space Grotesk',sans-serif;
+  color:var(--navy);
+  font-size:21px;
+  margin-bottom:20px;
+}
+
+.form-group {margin-bottom:17px}
+
+.form-group label {
+  display:block;
+  font-weight:700;
+  color:var(--navy);
+  font-size:13px;
+  margin-bottom:7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width:100%;
+  padding:13px;
+  border:1px solid var(--border);
+  border-radius:7px;
+  outline:none;
+  background:white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color:#a8cb36;
+  box-shadow:0 0 0 3px rgba(214,255,85,.2);
+}
+
+.form-row {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+}
+
+.cart-item {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:15px;
+  padding:15px 0;
+  border-bottom:1px solid var(--border);
+}
+
+.cart-item:last-child {border-bottom:none}
+
+.item-name {
+  font-weight:700;
+  color:var(--navy);
+  font-size:14px;
+}
+
+.item-detail {
+  color:var(--muted);
+  font-size:12px;
+}
+
+.item-price {
+  font-weight:800;
+  color:var(--navy);
+  white-space:nowrap;
+  font-size:14px;
+}
+
+.quantity-controls {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-top:8px;
+}
+
+.quantity-controls button {
+  border:1px solid var(--border);
+  background:#f8fafc;
+  border-radius:5px;
+  width:27px;
+  height:27px;
+  cursor:pointer;
+  color:var(--navy);
+  font-weight:800;
+}
+
+.remove-button {
+  border:none;
+  background:none;
+  color:#c0392b;
+  font-size:12px;
+  cursor:pointer;
+  margin-top:5px;
+}
+
+.summary-line {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:10px 0;
+  color:var(--muted);
+  font-size:14px;
+}
+
+.summary-total {
+  border-top:1px solid var(--border);
+  margin-top:10px;
+  padding-top:18px;
+  display:flex;
+  justify-content:space-between;
+  font-size:20px;
+  font-weight:800;
+  color:var(--navy);
+}
+
+.total-value {color:var(--navy)}
+
+.checkout-button {
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:8px;
+  background:var(--navy);
+  color:var(--lime);
+  font-weight:800;
+  cursor:pointer;
+  margin-top:20px;
+}
+
+.checkout-button:hover {background:var(--navy2)}
+
+.checkout-button:disabled {
+  opacity:.5;
+  cursor:not-allowed;
+}
+
+.empty-cart {
+  text-align:center;
+  padding:30px 10px;
+}
+
+.empty-cart h3 {
+  font-family:'Space Grotesk',sans-serif;
+  color:var(--navy);
+  margin-bottom:8px;
+}
+
+.empty-cart p {
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:18px;
+}
+
+.shop-link {
+  display:inline-block;
+  padding:11px 18px;
+  background:var(--lime);
+  color:var(--navy);
+  border-radius:7px;
+  font-weight:800;
+  font-size:13px;
+}
+
+.secure-note {
+  font-size:12px;
+  color:var(--muted);
+  margin-top:13px;
+  text-align:center;
+}
+
+.notice {
+  background:#f2f7e4;
+  border:1px solid #dceab7;
+  border-radius:8px;
+  padding:13px;
+  font-size:12px;
+  color:#52652a;
+  margin-top:15px;
+}
+
+footer {
+  background:var(--navy);
+  color:#aebdce;
+  text-align:center;
+  padding:25px 0;
+  font-size:12px;
+}
+
+@media(max-width:800px) {
+  .checkout-layout {grid-template-columns:1fr}
+}
+
+@media(max-width:520px) {
+  .panel {padding:20px 16px}
+  .form-row {grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo">MARKORA<span>.</span></a>
+    <a href="store.html" class="back">← Continue shopping</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Complete your order.</h1>
+    <p>Review your items and provide your details to continue.</p>
+  </div>
+</section>
+
+<main class="container checkout-layout">
+
+  <div>
+
+    <section class="panel">
+      <h2>Customer information</h2>
+
+      <form id="checkoutForm">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First name *</label>
+            <input id="firstName" required placeholder="First name">
+          </div>
+
+          <div class="form-group">
+            <label for="lastName">Last name *</label>
+            <input id="lastName" required placeholder="Last name">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email address *</label>
+          <input id="email" type="email" required placeholder="you@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone / WhatsApp number *</label>
+          <input id="phone" type="tel" required placeholder="+27 ...">
+        </div>
+
+        <div class="form-group">
+          <label for="country">Country *</label>
+          <input id="country" required placeholder="Your country">
+        </div>
+
+        <div class="form-group">
+          <label for="delivery">Delivery method *</label>
+          <select id="delivery" required>
+            <option value="">Select delivery method</option>
+            <option value="Digital delivery">Digital product / Download</option>
+            <option value="Courier delivery">Courier / Shipping</option>
+            <option value="Online service">Online service</option>
+            <option value="In-person service">In-person service</option>
+          </select>
+        </div>
+
+        <div class="form-group" id="addressGroup" style="display:none">
+          <label for="address">Delivery address *</label>
+          <textarea id="address" placeholder="Street address, city, postal code and country"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Order notes (optional)</label>
+          <textarea id="notes" placeholder="Anything we should know about your order?"></textarea>
+        </div>
+
+        <div class="notice">
+          Submitting this form sends an order request to MARKORA through
+          WhatsApp. It does not collect payment or confirm an order automatically.
+        </div>
+
+        <button type="submit" class="checkout-button" id="submitButton">
+          Submit Order Request →
+        </button>
+
+        <p class="secure-note">
+          Your order details will be sent to MARKORA for confirmation.
+        </p>
+
+      </form>
+    </section>
+
+  </div>
+
+  <aside>
+
+    <section class="panel">
+      <h2>Your shopping cart</h2>
+
+      <div id="cartItems"></div>
+
+      <div id="cartSummary">
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <strong id="subtotal">R0</strong>
+        </div>
+
+        <div class="summary-line">
+          <span>Delivery</span>
+          <strong id="deliveryCost">Calculated separately</strong>
+        </div>
+
+        <div class="summary-total">
+          <span>Total</span>
+          <span class="total-value" id="total">R0</span>
+        </div>
+
+        <p class="secure-note">
+          Any shipping charges, taxes or other applicable fees will be
+          confirmed before payment.
+        </p>
+      </div>
+
+    </section>
+
+    <section class="panel">
+      <h2>Shopping with MARKORA</h2>
+      <p style="font-size:14px;color:#718096">
+        MARKORA connects entrepreneurs and businesses with products,
+        tools and services that help them build and grow.
+      </p>
+    </section>
+
+  </aside>
+
+</main>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> MARKORA Business Commerce. All rights reserved.
+  </div>
+</footer>
+
+<script>
+/*
+  MARKORA CHECKOUT
+
+  Cart storage key: sss_cart
+
+  Supports:
+  1. Array of cart objects:
+     [{id:"social", name:"...", price:299, quantity:1}]
+
+  2. Object of product quantities:
+     {social:1, finance:2}
+
+  3. Array of product IDs:
+     ["social","finance"]
+
+  Keep this product list aligned with store.html.
+*/
+
+const PRODUCTS = {
+  social: {
+    name: "Social Media Business Kit",
+    price: 299
+  },
+  finance: {
+    name: "Business Finance Toolkit",
+    price: 249
+  },
+  crm: {
+    name: "Customer Management Toolkit",
+    price: 399
+  },
+  businessplan: {
+    name: "Business Plan Template",
+    price: 399
+  },
+  ecommerce: {
+    name: "E-commerce Starter Toolkit",
+    price: 499
+  },
+  branding: {
+    name: "Brand Identity Toolkit",
+    price: 299
+  },
+  hr: {
+    name: "HR & Recruitment Toolkit",
+    price: 399
+  },
+  retail: {
+    name: "Retail Business Toolkit",
+    price: 399
+  },
+  whatsapp: {
+    name: "WhatsApp Business Toolkit",
+    price: 199
+  },
+  pitch: {
+    name: "Investor Pitch Deck Toolkit",
+    price: 499
+  },
+  productivity: {
+    name: "Business Productivity Toolkit",
+    price: 199
+  },
+  training: {
+    name: "Business Training Toolkit",
+    price: 349
+  }
+};
+
+const CART_KEY = "sss_cart";
+
+let cart = [];
+
+function money(amount) {
+  return "R" + Number(amount).toLocaleString("en-ZA", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2
+  });
+}
+
+function loadCart() {
+  let saved;
+
+  try {
+    saved = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
+  } catch (error) {
+    saved = [];
+  }
+
+  let items = [];
+
+  if (Array.isArray(saved)) {
+    if (saved.length && typeof saved[0] === "string") {
+      items = saved.map(id => ({
+        id,
+        quantity: 1
+      }));
+    } else {
+      items = saved;
+    }
+  } else if (saved && typeof saved === "object") {
+    items = Object.entries(saved).map(([id, quantity]) => ({
+      id,
+      quantity
+    }));
+  }
+
+  cart = items.map(item => {
+    const id = String(item.id || "");
+    const product = PRODUCTS[id];
+
+    if (!product) return null;
+
+    const quantity = Math.max(
+      1,
+      Math.min(99, parseInt(item.quantity ?? item.qty ?? 1, 10) || 1)
+    );
+
+    return {
+      id,
+      name: product.name,
+      price: product.price,
+      quantity
+    };
+  }).filter(Boolean);
+
+  saveCart();
+}
+
+function saveCart() {
+  localStorage.setItem(CART_KEY, JSON.stringify(cart));
+}
+
+function getSubtotal() {
+  return cart.reduce((sum, item) => {
+    return sum + (item.price * item.quantity);
+  }, 0);
+}
+
+function renderCart() {
+  const cartItems = document.getElementById("cartItems");
+  const cartSummary = document.getElementById("cartSummary");
+  const submitButton = document.getElementById("submitButton");
+
+  if (!cart.length) {
+    cartItems.innerHTML = `
+      <div class="empty-cart">
+        <h3>Your cart is empty.</h3>
+        <p>You haven't added any products yet.</p>
+        <a href="store.html" class="shop-link">Explore the marketplace</a>
+      </div>
+    `;
+
+    cartSummary.style.display = "none";
+    submitButton.disabled = true;
+    return;
+  }
+
+  cartSummary.style.display = "block";
+  submitButton.disabled = false;
+
+  cartItems.innerHTML = cart.map(item => `
+    <div class="cart-item">
+      <div>
+        <div class="item-name">${escapeHTML(item.name)}</div>
+        <div class="item-detail">${money(item.price)} each</div>
+
+        <div class="quantity-controls">
+          <button type="button" onclick="changeQuantity('${item.id}', -1)">−</button>
+          <span>${item.quantity}</span>
+          <button type="button" onclick="changeQuantity('${item.id}', 1)">+</button>
+        </div>
+
+        <button type="button" class="remove-button"
+          onclick="removeItem('${item.id}')">Remove</button>
+      </div>
+
+      <div class="item-price">${money(item.price * item.quantity)}</div>
+    </div>
+  `).join("");
+
+  const subtotal = getSubtotal();
+
+  document.getElementById("subtotal").textContent = money(subtotal);
+  document.getElementById("total").textContent = money(subtotal);
+}
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  })[char]);
+}
+
+function changeQuantity(id, change) {
+  const item = cart.find(product => product.id === id);
+  if (!item) return;
+
+  item.quantity += change;
+
+  if (item.quantity <= 0) {
+    cart = cart.filter(product => product.id !== id);
+  }
+
+  saveCart();
+  renderCart();
+}
+
+function removeItem(id) {
+  cart = cart.filter(product => product.id !== id);
+  saveCart();
+  renderCart();
+}
+
+document.getElementById("delivery").addEventListener("change", function() {
+  const needsAddress = this.value === "Courier delivery";
+  const addressGroup = document.getElementById("addressGroup");
+  const addressInput = document.getElementById("address");
+
+  addressGroup.style.display = needsAddress ? "block" : "none";
+  addressInput.required = needsAddress;
+});
+
+document.getElementById("checkoutForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  if (!cart.length) {
+    alert("Your shopping cart is empty.");
+    return;
+  }
+
+  const firstName = document.getElementById("firstName").value.trim();
+  const lastName = document.getElementById("lastName").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const country = document.getElementById("country").value.trim();
+  const delivery = document.getElementById("delivery").value;
+  const address = document.getElementById("address").value.trim();
+  const notes = document.getElementById("notes").value.trim();
+
+  if (delivery === "Courier delivery" && !address) {
+    alert("Please provide your delivery address.");
+    return;
+  }
+
+  const subtotal = getSubtotal();
+
+  const orderLines = cart.map(item =>
+    "- " + item.name +
+    " | Quantity: " + item.quantity +
+    " | Unit price: " + money(item.price) +
+    " | Line total: " + money(item.price * item.quantity)
+  ).join("\n");
+
+  const orderReference = "MK" + Date.now();
+
+  const message =
+`MARKORA NEW ORDER REQUEST
+
+ORDER REFERENCE: ${orderReference}
+
+CUSTOMER:
+${firstName} ${lastName}
+
+EMAIL:
+${email}
+
+PHONE:
+${phone}
+
+COUNTRY:
+${country}
+
+DELIVERY METHOD:
+${delivery}
+
+DELIVERY ADDRESS:
+${address || "Not applicable / to be confirmed"}
+
+ORDER ITEMS:
+${orderLines}
+
+SUBTOTAL:
+${money(subtotal)}
+
+DELIVERY:
+To be confirmed if applicable
+
+TOTAL BEFORE ANY ADDITIONAL FEES:
+${money(subtotal)}
+
+CUSTOMER NOTES:
+${notes || "None"}
+
+Please confirm availability, delivery arrangements and payment instructions.`;
+
+  const whatsappNumber = "27721526683";
+
+  const whatsappURL =
+    "https://wa.me/" + whatsappNumber +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(whatsappURL, "_blank");
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+loadCart();
+renderCart();
+</script>
+
+</body>
+</html>
