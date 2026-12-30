@@ -1,0 +1,750 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact MARKORA Business Commerce for customer support, seller applications, business partnerships and general enquiries.">
+<title>Contact MARKORA | Business Commerce</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy:#101D30;
+  --navy2:#172941;
+  --lime:#D6FF55;
+  --white:#fff;
+  --grey:#EEF1F5;
+  --text:#253247;
+  --muted:#718096;
+  --border:#e1e6ed;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html {scroll-behavior:smooth}
+
+body {
+  font-family:'DM Sans',sans-serif;
+  color:var(--text);
+  background:white;
+  line-height:1.6;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+input,select,textarea,button {font:inherit}
+
+.container {
+  width:min(1120px,90%);
+  margin:auto;
+}
+
+header {
+  background:var(--navy);
+  color:white;
+  padding:17px 0;
+}
+
+.nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.logo {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:28px;
+  font-weight:700;
+  letter-spacing:-1.5px;
+}
+
+.logo span {color:var(--lime)}
+
+.nav-links {
+  display:flex;
+  gap:24px;
+  font-size:14px;
+  color:#e0e7ef;
+}
+
+.nav-links a:hover {color:var(--lime)}
+
+.nav-button {
+  background:var(--lime);
+  color:var(--navy);
+  padding:11px 17px;
+  border-radius:7px;
+  font-size:13px;
+  font-weight:800;
+}
+
+.hero {
+  background:var(--navy);
+  color:white;
+  padding:75px 0 85px;
+}
+
+.eyebrow {
+  color:var(--lime);
+  font-size:12px;
+  letter-spacing:2px;
+  font-weight:800;
+  text-transform:uppercase;
+  margin-bottom:15px;
+}
+
+h1,h2,h3 {
+  font-family:'Space Grotesk',sans-serif;
+  line-height:1.17;
+}
+
+.hero h1 {
+  font-size:clamp(40px,6vw,60px);
+  letter-spacing:-2px;
+  margin-bottom:18px;
+}
+
+.hero h1 span {color:var(--lime)}
+
+.hero p {
+  max-width:650px;
+  color:#c8d2df;
+  font-size:16px;
+}
+
+section {padding:70px 0}
+
+.contact-layout {
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:35px;
+  align-items:start;
+}
+
+.contact-info h2 {
+  font-size:34px;
+  color:var(--navy);
+  margin-bottom:13px;
+}
+
+.contact-info > p {
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:27px;
+}
+
+.contact-card {
+  display:flex;
+  align-items:flex-start;
+  gap:15px;
+  padding:19px 0;
+  border-bottom:1px solid var(--border);
+}
+
+.contact-icon {
+  background:#eff7d9;
+  width:43px;
+  height:43px;
+  flex-shrink:0;
+  display:grid;
+  place-items:center;
+  border-radius:9px;
+  font-size:19px;
+}
+
+.contact-card h3 {
+  font-size:15px;
+  color:var(--navy);
+  margin-bottom:3px;
+}
+
+.contact-card p {
+  font-size:13px;
+  color:var(--muted);
+}
+
+.contact-card a {
+  color:#617f12;
+  font-weight:700;
+  font-size:13px;
+}
+
+.form-panel {
+  padding:32px;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:14px;
+  box-shadow:0 10px 35px rgba(16,29,48,.05);
+}
+
+.form-panel h2 {
+  font-size:25px;
+  color:var(--navy);
+  margin-bottom:8px;
+}
+
+.form-subtitle {
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:25px;
+}
+
+.form-group {margin-bottom:17px}
+
+.form-group label {
+  display:block;
+  color:var(--navy);
+  font-size:13px;
+  font-weight:700;
+  margin-bottom:7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width:100%;
+  padding:13px;
+  border:1px solid var(--border);
+  border-radius:7px;
+  background:white;
+  color:var(--text);
+  outline:none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color:#a8cb36;
+  box-shadow:0 0 0 3px rgba(214,255,85,.2);
+}
+
+.form-group textarea {
+  min-height:130px;
+  resize:vertical;
+}
+
+.form-row {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+}
+
+.submit-button {
+  width:100%;
+  background:var(--navy);
+  color:var(--lime);
+  padding:15px;
+  border:none;
+  border-radius:7px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.submit-button:hover {background:var(--navy2)}
+
+.form-note {
+  font-size:12px;
+  color:var(--muted);
+  text-align:center;
+  margin-top:13px;
+}
+
+.reason-section {background:var(--grey)}
+
+.section-heading {
+  max-width:700px;
+  margin-bottom:35px;
+}
+
+.section-heading h2 {
+  font-size:clamp(29px,4vw,40px);
+  color:var(--navy);
+  margin-bottom:13px;
+}
+
+.section-heading p {
+  font-size:14px;
+  color:var(--muted);
+}
+
+.reason-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.reason-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:11px;
+  padding:24px;
+}
+
+.reason-card h3 {
+  color:var(--navy);
+  font-size:18px;
+  margin-bottom:9px;
+}
+
+.reason-card p {
+  color:var(--muted);
+  font-size:13px;
+}
+
+.cta {
+  background:var(--navy);
+  color:white;
+  text-align:center;
+}
+
+.cta h2 {
+  font-size:clamp(29px,4vw,42px);
+  margin-bottom:13px;
+}
+
+.cta p {
+  max-width:600px;
+  margin:0 auto 24px;
+  color:#c8d2df;
+  font-size:14px;
+}
+
+.primary-button {
+  display:inline-block;
+  padding:14px 23px;
+  background:var(--lime);
+  color:var(--navy);
+  border-radius:7px;
+  font-weight:800;
+  font-size:14px;
+}
+
+footer {
+  background:var(--navy);
+  color:white;
+  padding:40px 0 22px;
+}
+
+.footer-content {
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:25px;
+}
+
+footer p {
+  color:#aebdce;
+  font-size:13px;
+  margin-top:8px;
+}
+
+.footer-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  font-size:13px;
+  color:#d7e0eb;
+}
+
+.footer-bottom {
+  border-top:1px solid #33445a;
+  margin-top:28px;
+  padding-top:20px;
+  color:#aebdce;
+  font-size:12px;
+}
+
+@media(max-width:800px) {
+  .nav-links {display:none}
+  .contact-layout {grid-template-columns:1fr}
+  .reason-grid {grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:550px) {
+  .hero {padding:60px 0}
+  section {padding:50px 0}
+  .reason-grid {grid-template-columns:1fr}
+  .form-panel {padding:23px 17px}
+  .form-row {grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+
+    <a href="index.html" class="logo">MARKORA<span>.</span></a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="store.html">Marketplace</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="seller-apply.html" class="nav-button">
+      Become a Seller
+    </a>
+
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container">
+
+    <div class="eyebrow">CONTACT MARKORA</div>
+
+    <h1>Let's talk <span>business.</span></h1>
+
+    <p>
+      Have a question, want to become a seller, explore a partnership
+      or need help with an order? We would like to hear from you.
+      Reach out and let's start a conversation.
+    </p>
+
+  </div>
+</section>
+
+<section>
+  <div class="container contact-layout">
+
+    <div class="contact-info">
+
+      <div class="eyebrow" style="color:#789b18">
+        GET IN TOUCH
+      </div>
+
+      <h2>How can we help?</h2>
+
+      <p>
+        Whether you are a customer, entrepreneur, seller, supplier
+        or potential business partner, contact MARKORA using the
+        details below.
+      </p>
+
+      <div class="contact-card">
+
+        <div class="contact-icon">✉️</div>
+
+        <div>
+          <h3>Email enquiries</h3>
+          <p>For business and general enquiries</p>
+          <a href="mailto:hello@studentstartupstudio.com">
+            hello@studentstartupstudio.com
+          </a>
+        </div>
+
+      </div>
+
+      <div class="contact-card">
+
+        <div class="contact-icon">💬</div>
+
+        <div>
+          <h3>WhatsApp</h3>
+          <p>Contact our team directly</p>
+          <a href="https://wa.me/27721526683" target="_blank" rel="noopener">
+            +27 72 152 6683
+          </a>
+        </div>
+
+      </div>
+
+      <div class="contact-card">
+
+        <div class="contact-icon">🌍</div>
+
+        <div>
+          <h3>Marketplace enquiries</h3>
+          <p>
+            Customer support, sellers, suppliers and international
+            business opportunities.
+          </p>
+          <a href="seller-apply.html">Apply to become a seller →</a>
+        </div>
+
+      </div>
+
+      <div class="contact-card">
+
+        <div class="contact-icon">🤝</div>
+
+        <div>
+          <h3>Business partnerships</h3>
+          <p>
+            Interested in collaborating with MARKORA?
+            Send us a partnership enquiry.
+          </p>
+          <a href="#contactForm">Start a conversation →</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="form-panel" id="contactForm">
+
+      <h2>Send us a message.</h2>
+
+      <p class="form-subtitle">
+        Complete the form and continue to WhatsApp to send your enquiry.
+      </p>
+
+      <form id="contactFormElement">
+
+        <div class="form-row">
+
+          <div class="form-group">
+            <label for="name">Your name *</label>
+            <input type="text" id="name" required placeholder="Full name">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email address *</label>
+            <input type="email" id="email" required placeholder="you@example.com">
+          </div>
+
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone / WhatsApp number</label>
+          <input type="tel" id="phone" placeholder="+27 ...">
+        </div>
+
+        <div class="form-group">
+          <label for="type">What is your enquiry about? *</label>
+
+          <select id="type" required>
+            <option value="">Select enquiry type</option>
+            <option>Customer Support</option>
+            <option>Order Enquiry</option>
+            <option>Become a Seller</option>
+            <option>Supplier Enquiry</option>
+            <option>Business Partnership</option>
+            <option>Professional Services</option>
+            <option>Investment Enquiry</option>
+            <option>General Enquiry</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject *</label>
+          <input type="text" id="subject" required placeholder="What would you like to discuss?">
+        </div>
+
+        <div class="form-group">
+          <label for="message">Your message *</label>
+          <textarea id="message" required placeholder="Tell us how we can help..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-button">
+          Send Your Enquiry →
+        </button>
+
+        <p class="form-note">
+          Your message will open in WhatsApp for you to review and send.
+        </p>
+
+      </form>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="reason-section">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div class="eyebrow" style="color:#789b18">
+        CONNECT WITH MARKORA
+      </div>
+
+      <h2>We welcome different kinds of enquiries.</h2>
+
+      <p>
+        MARKORA is developing a connected business commerce
+        marketplace. Here are some of the ways you can engage with us.
+      </p>
+
+    </div>
+
+    <div class="reason-grid">
+
+      <div class="reason-card">
+        <h3>For Customers</h3>
+        <p>
+          Questions about products, services, orders, delivery
+          or marketplace support.
+        </p>
+      </div>
+
+      <div class="reason-card">
+        <h3>For Sellers</h3>
+        <p>
+          Interested in listing your products, digital resources
+          or professional services?
+        </p>
+      </div>
+
+      <div class="reason-card">
+        <h3>For Suppliers</h3>
+        <p>
+          Want to introduce your products or discuss supplying
+          the MARKORA marketplace?
+        </p>
+      </div>
+
+      <div class="reason-card">
+        <h3>For Businesses</h3>
+        <p>
+          Looking for business solutions, consulting, branding
+          or digital development support?
+        </p>
+      </div>
+
+      <div class="reason-card">
+        <h3>For Partners</h3>
+        <p>
+          Explore commercial collaborations and opportunities
+          to work together.
+        </p>
+      </div>
+
+      <div class="reason-card">
+        <h3>For Investors</h3>
+        <p>
+          Interested in learning about the MARKORA business
+          marketplace and its development?
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="cta">
+
+  <div class="container">
+
+    <div class="eyebrow">JOIN THE MARKETPLACE</div>
+
+    <h2>Business moves here.</h2>
+
+    <p>
+      Discover business solutions, connect with sellers and
+      explore new opportunities through MARKORA.
+    </p>
+
+    <a href="store.html" class="primary-button">
+      Explore the Marketplace →
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <div class="container">
+
+    <div class="footer-content">
+
+      <div>
+        <a href="index.html" class="logo">MARKORA<span>.</span></a>
+        <p>Business moves here.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="store.html">Marketplace</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="seller-apply.html">Become a Seller</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © <span id="year"></span> MARKORA Business Commerce. All rights reserved.
+    </div>
+
+  </div>
+
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+document.getElementById("contactFormElement")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const type = document.getElementById("type").value;
+  const subject = document.getElementById("subject").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  const whatsappMessage =
+`MARKORA WEBSITE ENQUIRY
+
+NAME:
+${name}
+
+EMAIL:
+${email}
+
+PHONE:
+${phone || "Not provided"}
+
+ENQUIRY TYPE:
+${type}
+
+SUBJECT:
+${subject}
+
+MESSAGE:
+${message}
+
+Sent from the MARKORA website.`;
+
+  const whatsappNumber = "27721526683";
+
+  const whatsappURL =
+    "https://wa.me/" + whatsappNumber +
+    "?text=" + encodeURIComponent(whatsappMessage);
+
+  window.open(whatsappURL, "_blank");
+
+});
+</script>
+
+</body>
+</html>
