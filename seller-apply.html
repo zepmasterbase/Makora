@@ -1,0 +1,1061 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Become a MARKORA seller. Reach customers, showcase your products and services, and grow your business through global business commerce.">
+  <title>Become a Seller | MARKORA Business Commerce</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #101D30;
+      --navy2: #172941;
+      --lime: #D6FF55;
+      --white: #ffffff;
+      --grey: #EEF1F5;
+      --text: #253247;
+      --muted: #718096;
+      --border: #e1e6ed;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 17px 0;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: -1.5px;
+    }
+
+    .logo span {
+      color: var(--lime);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 14px;
+      color: #e0e7ef;
+    }
+
+    .nav-links a:hover {
+      color: var(--lime);
+    }
+
+    .nav-button {
+      background: var(--lime);
+      color: var(--navy);
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .hero {
+      background: var(--navy);
+      color: white;
+      padding: 85px 0 95px;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      color: var(--lime);
+      font-size: 12px;
+      letter-spacing: 2px;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(39px, 6vw, 66px);
+      letter-spacing: -2.5px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: var(--lime);
+    }
+
+    .hero p {
+      color: #c8d2df;
+      font-size: 17px;
+      max-width: 610px;
+      margin-bottom: 30px;
+    }
+
+    .primary-button {
+      display: inline-block;
+      background: var(--lime);
+      color: var(--navy);
+      padding: 15px 24px;
+      border-radius: 8px;
+      font-weight: 800;
+      border: none;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .primary-button:hover {
+      transform: translateY(-2px);
+      filter: brightness(.96);
+    }
+
+    .secondary-button {
+      display: inline-block;
+      border: 1px solid #68788d;
+      color: white;
+      padding: 14px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      margin-left: 10px;
+    }
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-heading {
+      max-width: 680px;
+      margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(29px, 4vw, 42px);
+      color: var(--navy);
+      margin-bottom: 14px;
+      letter-spacing: -1px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .benefit {
+      padding: 27px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: white;
+    }
+
+    .benefit-icon {
+      width: 45px;
+      height: 45px;
+      background: #eff7d9;
+      color: var(--navy);
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      font-size: 21px;
+      margin-bottom: 20px;
+    }
+
+    .benefit h3 {
+      color: var(--navy);
+      font-size: 19px;
+      margin-bottom: 10px;
+    }
+
+    .benefit p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .categories-section {
+      background: var(--grey);
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .category {
+      background: white;
+      padding: 21px;
+      border-radius: 10px;
+      font-weight: 700;
+      color: var(--navy);
+      border: 1px solid #e5e9ee;
+    }
+
+    .category span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 400;
+      margin-top: 5px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .step-number {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 34px;
+      color: #b5d93c;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .step h3 {
+      color: var(--navy);
+      margin-bottom: 9px;
+      font-size: 19px;
+    }
+
+    .step p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .commission {
+      background: var(--navy);
+      color: white;
+    }
+
+    .commission-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .commission h2 {
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .commission p {
+      color: #c8d2df;
+      max-width: 600px;
+    }
+
+    .commission-box {
+      background: var(--lime);
+      color: var(--navy);
+      padding: 28px 35px;
+      border-radius: 14px;
+      min-width: 190px;
+      text-align: center;
+    }
+
+    .commission-box strong {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 48px;
+    }
+
+    .commission-box span {
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .form-section {
+      background: #f8fafc;
+    }
+
+    .form-layout {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 45px;
+      align-items: start;
+    }
+
+    .form-info h2 {
+      color: var(--navy);
+      font-size: 38px;
+      margin-bottom: 16px;
+    }
+
+    .form-info p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .form-info ul {
+      padding-left: 20px;
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .form-info li {
+      margin-bottom: 12px;
+    }
+
+    .application-form {
+      background: white;
+      padding: 32px;
+      border-radius: 15px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 35px rgba(16,29,48,.05);
+    }
+
+    .application-form h3 {
+      font-size: 23px;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .form-subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 17px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 13px;
+      margin-bottom: 7px;
+      color: var(--navy);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 13px 14px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      outline: none;
+      background: #fff;
+      color: var(--text);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: #a8cb36;
+      box-shadow: 0 0 0 3px rgba(214,255,85,.2);
+    }
+
+    .form-group textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px;
+    }
+
+    .terms {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 12px;
+      color: var(--muted);
+      margin: 18px 0;
+    }
+
+    .terms input {
+      margin-top: 4px;
+    }
+
+    .submit-button {
+      width: 100%;
+      padding: 15px;
+      background: var(--navy);
+      color: var(--lime);
+      border: none;
+      border-radius: 8px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .submit-button:hover {
+      background: var(--navy2);
+    }
+
+    .notice {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 14px;
+      text-align: center;
+    }
+
+    .faq {
+      max-width: 780px;
+    }
+
+    .faq-item {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-item h3 {
+      font-size: 17px;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .faq-item p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 42px 0;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    footer p {
+      color: #aebdce;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 13px;
+      color: #d7e0eb;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #33445a;
+      margin-top: 30px;
+      padding-top: 20px;
+      color: #aebdce;
+      font-size: 12px;
+    }
+
+    @media(max-width: 800px) {
+      .nav-links {
+        display: none;
+      }
+
+      .benefit-grid,
+      .steps {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .category-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .form-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .commission-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media(max-width: 520px) {
+      .hero {
+        padding: 65px 0;
+      }
+
+      .secondary-button {
+        margin: 12px 0 0;
+      }
+
+      .benefit-grid,
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .application-form {
+        padding: 22px 17px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo">MARKORA<span>.</span></a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="store.html">Marketplace</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <a href="#apply" class="nav-button">Become a Seller</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">MARKORA SELLER NETWORK</div>
+
+        <h1>Put your business in front of the <span>world.</span></h1>
+
+        <p>
+          Have a product, business tool, digital solution or professional service?
+          Join MARKORA and connect what you sell with entrepreneurs and businesses
+          looking for solutions.
+        </p>
+
+        <a href="#apply" class="primary-button">Apply to Become a Seller →</a>
+        <a href="store.html" class="secondary-button">Explore Marketplace</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <h2>Grow your business with MARKORA.</h2>
+        <p>
+          MARKORA is building a marketplace where business owners, entrepreneurs
+          and organisations can discover and purchase products and services that
+          help them operate, build and grow.
+        </p>
+      </div>
+
+      <div class="benefit-grid">
+        <div class="benefit">
+          <div class="benefit-icon">🌍</div>
+          <h3>Reach More Customers</h3>
+          <p>
+            Make your products and services discoverable to customers beyond
+            your existing network.
+          </p>
+        </div>
+
+        <div class="benefit">
+          <div class="benefit-icon">🛍️</div>
+          <h3>Showcase Your Offers</h3>
+          <p>
+            Present your business products, digital downloads, tools and
+            professional services in one marketplace.
+          </p>
+        </div>
+
+        <div class="benefit">
+          <div class="benefit-icon">📈</div>
+          <h3>Build Your Business</h3>
+          <p>
+            Grow your visibility, attract buyers and create new commercial
+            opportunities.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="categories-section">
+    <div class="container">
+      <div class="section-heading">
+        <h2>What can you sell?</h2>
+        <p>
+          We welcome applications from businesses, independent sellers,
+          professionals and creators offering useful business solutions.
+        </p>
+      </div>
+
+      <div class="category-grid">
+        <div class="category">
+          Business Tools
+          <span>Templates, plans and resources</span>
+        </div>
+
+        <div class="category">
+          Marketing & Branding
+          <span>Design, marketing and advertising</span>
+        </div>
+
+        <div class="category">
+          Technology
+          <span>Software, hardware and digital tools</span>
+        </div>
+
+        <div class="category">
+          Finance & Admin
+          <span>Accounting and business support</span>
+        </div>
+
+        <div class="category">
+          Retail & Products
+          <span>Physical business products</span>
+        </div>
+
+        <div class="category">
+          E-commerce
+          <span>Online selling solutions</span>
+        </div>
+
+        <div class="category">
+          Professional Services
+          <span>Consulting and expertise</span>
+        </div>
+
+        <div class="category">
+          Education & Training
+          <span>Courses and learning resources</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <h2>How seller onboarding works.</h2>
+        <p>
+          Start with an application. Our team will review your information
+          before discussing the next steps.
+        </p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <h3>Apply</h3>
+          <p>
+            Submit your business details, product category and what you want
+            to sell.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">02</div>
+          <h3>Get Reviewed</h3>
+          <p>
+            MARKORA reviews your application, seller information and proposed
+            products or services.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">03</div>
+          <h3>Prepare to Sell</h3>
+          <p>
+            Approved sellers receive onboarding guidance before products or
+            services are published.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="commission">
+    <div class="container commission-inner">
+      <div>
+        <div class="eyebrow">SIMPLE SELLER MODEL</div>
+        <h2>Sell more. Keep more.</h2>
+        <p>
+          Our proposed standard marketplace commission is 20% per completed
+          sale. Sellers receive the remaining 80%, before applicable payment
+          processing fees, taxes, refunds and other agreed adjustments.
+          Any special arrangements will be confirmed in your seller agreement.
+        </p>
+      </div>
+
+      <div class="commission-box">
+        <strong>20%</strong>
+        <span>MARKORA COMMISSION</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section" id="apply">
+    <div class="container form-layout">
+
+      <div class="form-info">
+        <div class="eyebrow" style="color:#789b18;">START SELLING</div>
+
+        <h2>Let's bring your business to MARKORA.</h2>
+
+        <p>
+          Complete the application form. Tell us about your business,
+          what you offer and how we can contact you.
+        </p>
+
+        <ul>
+          <li>Applications are reviewed before approval.</li>
+          <li>Businesses and independent sellers can apply.</li>
+          <li>Product quality and seller information will be assessed.</li>
+          <li>Seller terms and payment arrangements will be discussed.</li>
+          <li>Submitting an application does not guarantee approval.</li>
+        </ul>
+      </div>
+
+      <div class="application-form">
+        <h3>Seller Application</h3>
+        <p class="form-subtitle">
+          Fill in your details to begin the onboarding process.
+        </p>
+
+        <form id="sellerForm">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" required placeholder="Your full name">
+            </div>
+
+            <div class="form-group">
+              <label for="business">Business Name *</label>
+              <input type="text" id="business" required placeholder="Business name">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" required placeholder="you@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="phone">WhatsApp / Phone *</label>
+              <input type="tel" id="phone" required placeholder="+27 ...">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="country">Country *</label>
+              <input type="text" id="country" required placeholder="Your country">
+            </div>
+
+            <div class="form-group">
+              <label for="website">Website / Social Media</label>
+              <input type="url" id="website" placeholder="https://...">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="sellerType">Seller Type *</label>
+            <select id="sellerType" required>
+              <option value="">Select seller type</option>
+              <option>Registered Business</option>
+              <option>Individual Entrepreneur</option>
+              <option>Freelancer / Professional</option>
+              <option>Digital Product Creator</option>
+              <option>Manufacturer / Supplier</option>
+              <option>Retailer / Online Store</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="category">Main Selling Category *</label>
+            <select id="category" required>
+              <option value="">Select a category</option>
+              <option>Business Tools & Templates</option>
+              <option>Marketing & Branding</option>
+              <option>Technology & Software</option>
+              <option>Finance & Administration</option>
+              <option>Retail & Physical Products</option>
+              <option>E-commerce Solutions</option>
+              <option>Professional Services</option>
+              <option>Education & Training</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="products">What products or services do you want to sell? *</label>
+            <textarea id="products" required placeholder="Describe what you sell, your products or services, and the customers you serve."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="experience">Do you currently sell these products or services?</label>
+            <select id="experience">
+              <option value="Not yet selling">Not yet selling</option>
+              <option value="Selling online">Yes, selling online</option>
+              <option value="Selling offline">Yes, selling offline</option>
+              <option value="Selling both online and offline">Yes, selling both online and offline</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="delivery">How will customers receive their purchases?</label>
+            <select id="delivery">
+              <option value="Digital delivery">Digital delivery / Download</option>
+              <option value="Courier or shipping">Courier / Shipping</option>
+              <option value="In-person service">In-person service</option>
+              <option value="Online service">Online service</option>
+              <option value="Combination">Combination of methods</option>
+              <option value="Not yet decided">Not yet decided</option>
+            </select>
+          </div>
+
+          <div class="terms">
+            <input type="checkbox" id="agreement" required>
+            <label for="agreement">
+              I confirm that the information provided is accurate and understand
+              that this is an application, not automatic seller approval. I agree
+              to be contacted about MARKORA seller onboarding.
+            </label>
+          </div>
+
+          <button type="submit" class="submit-button">
+            Submit Seller Application →
+          </button>
+
+          <p class="notice">
+            Your application will open in WhatsApp for submission.
+            Please review the message before sending.
+          </p>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <h2>Frequently asked questions.</h2>
+      </div>
+
+      <div class="faq">
+
+        <div class="faq-item">
+          <h3>Who can apply to become a MARKORA seller?</h3>
+          <p>
+            Businesses, entrepreneurs, professionals, independent creators,
+            retailers, suppliers and service providers can apply.
+            Applications are subject to review.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Can I sell digital products?</h3>
+          <p>
+            Yes. Digital products such as templates, business documents,
+            guides, software and learning resources are welcome.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Can international sellers apply?</h3>
+          <p>
+            Yes, international sellers can apply. Seller eligibility,
+            supported payment countries, settlement currencies and payout
+            arrangements must be confirmed before activation.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>How much does MARKORA charge?</h3>
+          <p>
+            The proposed standard marketplace commission is 20% of each
+            completed sale. Final terms will be confirmed in the seller
+            agreement.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>When will my products go live?</h3>
+          <p>
+            Products and services can be published after your application,
+            seller details and listings have been reviewed and approved.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Does submitting this form guarantee approval?</h3>
+          <p>
+            No. Every application is subject to review and approval by
+            MARKORA.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+
+      <div>
+        <a href="index.html" class="logo">MARKORA<span>.</span></a>
+        <p>Business moves here.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="store.html">Marketplace</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © <span id="year"></span> MARKORA Business Commerce. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  document.getElementById("sellerForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const business = document.getElementById("business").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const country = document.getElementById("country").value.trim();
+    const website = document.getElementById("website").value.trim();
+    const sellerType = document.getElementById("sellerType").value;
+    const category = document.getElementById("category").value;
+    const products = document.getElementById("products").value.trim();
+    const experience = document.getElementById("experience").value;
+    const delivery = document.getElementById("delivery").value;
+    const agreement = document.getElementById("agreement").checked;
+
+    if (!agreement) {
+      alert("Please confirm the application declaration before continuing.");
+      return;
+    }
+
+    const message =
+`MARKORA SELLER APPLICATION
+
+FULL NAME:
+${name}
+
+BUSINESS NAME:
+${business}
+
+EMAIL:
+${email}
+
+PHONE / WHATSAPP:
+${phone}
+
+COUNTRY:
+${country}
+
+WEBSITE / SOCIAL:
+${website || "Not provided"}
+
+SELLER TYPE:
+${sellerType}
+
+CATEGORY:
+${category}
+
+PRODUCTS / SERVICES:
+${products}
+
+CURRENT SELLING STATUS:
+${experience}
+
+DELIVERY METHOD:
+${delivery}
+
+I confirm that the information provided is accurate and understand that my application is subject to MARKORA review and approval.`;
+
+    const whatsappNumber = "27721526683";
+    const whatsappURL =
+      "https://wa.me/" + whatsappNumber +
+      "?text=" + encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
+  });
+</script>
+
+</body>
+</html>
