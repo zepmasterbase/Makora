@@ -2,1068 +2,896 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Business Startup Packages | MARKORA</title>
-
-<meta name="description" content="Start, structure and grow your business with MARKORA. Explore business clarity sessions, startup blueprints and business launch packages.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
-<style>
-:root {
-  --navy:#101D30;
-  --navy2:#172941;
-  --lime:#D6FF55;
-  --white:#FFFFFF;
-  --grey:#EEF1F5;
-  --text:#253247;
-  --muted:#718096;
-  --border:#E1E6ED;
-}
-
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html {
-  scroll-behavior:smooth;
-}
-
-body {
-  font-family:'DM Sans',sans-serif;
-  background:white;
-  color:var(--text);
-  line-height:1.6;
-}
-
-a {
-  text-decoration:none;
-  color:inherit;
-}
-
-button {
-  font:inherit;
-}
-
-.container {
-  width:min(1150px,90%);
-  margin:auto;
-}
-
-/* NAVIGATION */
-
-header {
-  background:var(--navy);
-  color:white;
-  padding:17px 0;
-}
-
-.nav {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-
-.logo {
-  font-family:'Space Grotesk',sans-serif;
-  font-size:28px;
-  font-weight:700;
-  letter-spacing:-1.5px;
-}
-
-.logo span {
-  color:var(--lime);
-}
-
-.nav-links {
-  display:flex;
-  align-items:center;
-  gap:23px;
-  font-size:14px;
-  color:#e0e7ef;
-}
-
-.nav-links a:hover {
-  color:var(--lime);
-}
-
-.nav-button {
-  background:var(--lime);
-  color:var(--navy);
-  padding:11px 17px;
-  border-radius:7px;
-  font-size:13px;
-  font-weight:800;
-}
-
-/* HERO */
-
-.hero {
-  background:var(--navy);
-  color:white;
-  padding:90px 0 95px;
-}
-
-.hero-content {
-  max-width:800px;
-}
-
-.eyebrow {
-  color:var(--lime);
-  font-size:12px;
-  font-weight:800;
-  letter-spacing:2px;
-  text-transform:uppercase;
-  margin-bottom:16px;
-}
-
-.hero h1 {
-  font-family:'Space Grotesk',sans-serif;
-  font-size:clamp(39px,6vw,66px);
-  letter-spacing:-2.5px;
-  line-height:1.12;
-  margin-bottom:23px;
-}
-
-.hero h1 span {
-  color:var(--lime);
-}
-
-.hero p {
-  color:#c8d2df;
-  font-size:17px;
-  max-width:680px;
-  margin-bottom:30px;
-}
-
-.primary-button {
-  display:inline-block;
-  background:var(--lime);
-  color:var(--navy);
-  padding:15px 23px;
-  border-radius:8px;
-  font-size:14px;
-  font-weight:800;
-}
-
-/* GENERAL SECTIONS */
-
-section {
-  padding:75px 0;
-}
-
-.section-heading {
-  max-width:720px;
-  margin:0 auto 42px;
-  text-align:center;
-}
-
-.section-heading .eyebrow {
-  color:#789b18;
-}
-
-.section-heading h2 {
-  font-family:'Space Grotesk',sans-serif;
-  color:var(--navy);
-  font-size:clamp(30px,4vw,43px);
-  line-height:1.2;
-  letter-spacing:-1.2px;
-  margin-bottom:15px;
-}
-
-.section-heading p {
-  color:var(--muted);
-  font-size:15px;
-}
-
-/* PACKAGES */
-
-.packages-section {
-  background:#f8fafc;
-}
-
-.packages-grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:22px;
-}
-
-.package-card {
-  background:white;
-  border:1px solid var(--border);
-  border-radius:14px;
-  padding:30px;
-  position:relative;
-  display:flex;
-  flex-direction:column;
-  box-shadow:0 8px 25px rgba(16,29,48,.035);
-}
-
-.package-card.featured {
-  border:2px solid var(--navy);
-}
-
-.package-label {
-  display:inline-block;
-  width:fit-content;
-  background:#eff7d9;
-  color:#526c10;
-  padding:6px 11px;
-  border-radius:30px;
-  font-size:11px;
-  font-weight:800;
-  text-transform:uppercase;
-  letter-spacing:.6px;
-  margin-bottom:17px;
-}
-
-.package-card h3 {
-  font-family:'Space Grotesk',sans-serif;
-  color:var(--navy);
-  font-size:25px;
-  margin-bottom:9px;
-}
-
-.package-description {
-  color:var(--muted);
-  font-size:14px;
-  min-height:45px;
-}
-
-.price {
-  font-family:'Space Grotesk',sans-serif;
-  font-size:39px;
-  color:var(--navy);
-  font-weight:700;
-  margin:22px 0 4px;
-  letter-spacing:-1.5px;
-}
-
-.price small {
-  font-family:'DM Sans',sans-serif;
-  font-size:12px;
-  color:var(--muted);
-  font-weight:500;
-  letter-spacing:0;
-}
-
-.package-divider {
-  border:0;
-  border-top:1px solid var(--border);
-  margin:19px 0;
-}
-
-.includes-title {
-  font-size:13px;
-  font-weight:800;
-  color:var(--navy);
-  margin-bottom:12px;
-}
-
-.features {
-  list-style:none;
-  margin-bottom:25px;
-  flex:1;
-}
-
-.features li {
-  font-size:13px;
-  color:#536174;
-  margin-bottom:11px;
-  padding-left:24px;
-  position:relative;
-}
-
-.features li:before {
-  content:"✓";
-  position:absolute;
-  left:0;
-  color:#759c16;
-  font-weight:800;
-}
-
-.package-button {
-  display:block;
-  text-align:center;
-  padding:14px;
-  border:1px solid var(--navy);
-  color:var(--navy);
-  border-radius:7px;
-  font-weight:800;
-  font-size:14px;
-  transition:.2s;
-}
-
-.package-button:hover {
-  background:var(--navy);
-  color:var(--lime);
-}
-
-.featured .package-button {
-  background:var(--navy);
-  color:var(--lime);
-}
-
-.featured .package-button:hover {
-  background:var(--navy2);
-}
-
-/* PROCESS */
-
-.process-grid {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:20px;
-}
-
-.process-card {
-  padding:24px;
-  background:var(--grey);
-  border-radius:11px;
-}
-
-.process-number {
-  font-family:'Space Grotesk',sans-serif;
-  font-size:34px;
-  font-weight:700;
-  color:#9cbd38;
-  margin-bottom:12px;
-}
-
-.process-card h3 {
-  color:var(--navy);
-  font-size:17px;
-  margin-bottom:9px;
-}
-
-.process-card p {
-  color:var(--muted);
-  font-size:13px;
-}
-
-/* WHO IT IS FOR */
-
-.audience-section {
-  background:var(--grey);
-}
-
-.audience-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
-}
-
-.audience-card {
-  background:white;
-  padding:24px;
-  border-radius:11px;
-  border:1px solid var(--border);
-}
-
-.audience-card h3 {
-  color:var(--navy);
-  font-size:18px;
-  margin-bottom:9px;
-}
-
-.audience-card p {
-  color:var(--muted);
-  font-size:13px;
-}
-
-/* FAQ */
-
-.faq-list {
-  max-width:800px;
-  margin:auto;
-}
-
-.faq-item {
-  border-bottom:1px solid var(--border);
-  padding:21px 0;
-}
-
-.faq-item h3 {
-  font-family:'DM Sans',sans-serif;
-  font-size:16px;
-  color:var(--navy);
-  margin-bottom:9px;
-}
-
-.faq-item p {
-  color:var(--muted);
-  font-size:14px;
-}
-
-/* CTA */
-
-.cta {
-  background:var(--navy);
-  color:white;
-  text-align:center;
-}
-
-.cta h2 {
-  font-family:'Space Grotesk',sans-serif;
-  font-size:clamp(31px,4vw,46px);
-  margin-bottom:16px;
-}
-
-.cta p {
-  color:#c8d2df;
-  max-width:650px;
-  margin:0 auto 27px;
-  font-size:15px;
-}
-
-/* FOOTER */
-
-footer {
-  background:var(--navy);
-  color:white;
-  padding:42px 0 22px;
-}
-
-.footer-content {
-  display:flex;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:25px;
-}
-
-footer p {
-  color:#aebdce;
-  font-size:13px;
-  margin-top:8px;
-}
-
-.footer-links {
-  display:flex;
-  flex-wrap:wrap;
-  gap:20px;
-  font-size:13px;
-  color:#d7e0eb;
-}
-
-.footer-bottom {
-  border-top:1px solid #33445a;
-  margin-top:28px;
-  padding-top:20px;
-  color:#aebdce;
-  font-size:12px;
-}
-
-/* MOBILE */
-
-@media(max-width:850px) {
-  .nav-links {
-    display:none;
-  }
-
-  .process-grid {
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .audience-grid {
-    grid-template-columns:repeat(2,1fr);
-  }
-}
-
-@media(max-width:600px) {
-  .hero {
-    padding:65px 0;
-  }
-
-  section {
-    padding:55px 0;
-  }
-
-  .packages-grid,
-  .process-grid,
-  .audience-grid {
-    grid-template-columns:1fr;
-  }
-
-  .package-card {
-    padding:25px 21px;
-  }
-
-  .package-description {
-    min-height:auto;
-  }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101D30">
+  <title>Work With MARKORA | Business Packages</title>
+  <meta name="description" content="Choose your MARKORA business package, submit your project details and secure your place with payment.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #101D30;
+      --navy2: #172941;
+      --lime: #D6FF55;
+      --white: #FFFFFF;
+      --grey: #EEF1F5;
+      --muted: #697586;
+      --border: #DCE2E9;
+      --green: #16834A;
+      --red: #B42318;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #F5F7FA;
+      color: var(--navy);
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .topbar {
+      background: var(--navy);
+      color: white;
+      padding: 19px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+
+    .brand span { color: var(--lime); }
+
+    .top-link {
+      font-size: 13px;
+      color: #DCE4ED;
+    }
+
+    .hero {
+      background: var(--navy);
+      color: white;
+      padding: 65px 20px 85px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--lime);
+      border: 1px solid rgba(214,255,85,.35);
+      border-radius: 30px;
+      padding: 8px 14px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .hero h1 {
+      max-width: 780px;
+      margin: 22px auto 15px;
+      font-size: clamp(36px, 6vw, 62px);
+      line-height: 1.05;
+      letter-spacing: -2.5px;
+    }
+
+    .hero h1 span { color: var(--lime); }
+
+    .hero p {
+      max-width: 620px;
+      margin: auto;
+      color: #CBD5E1;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: -35px auto 70px;
+      padding: 0 20px;
+      position: relative;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin: 0 auto 30px;
+    }
+
+    .section-heading h2 {
+      font-size: 30px;
+      letter-spacing: -1px;
+      margin-bottom: 8px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 45px;
+    }
+
+    .package {
+      background: white;
+      border: 2px solid var(--border);
+      border-radius: 17px;
+      padding: 25px;
+      cursor: pointer;
+      transition: .2s ease;
+      position: relative;
+    }
+
+    .package:hover {
+      border-color: var(--navy);
+      transform: translateY(-3px);
+    }
+
+    .package.selected {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(16,29,48,.08);
+    }
+
+    .package.selected::after {
+      content: "SELECTED";
+      position: absolute;
+      top: 17px;
+      right: 17px;
+      background: var(--lime);
+      color: var(--navy);
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      padding: 6px 9px;
+      border-radius: 20px;
+    }
+
+    .package h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .package .description {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+      min-height: 42px;
+    }
+
+    .price {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      margin: 18px 0;
+      letter-spacing: -1px;
+    }
+
+    .package ul {
+      padding-left: 19px;
+      margin: 0;
+      color: #455468;
+      font-size: 13px;
+      line-height: 2;
+    }
+
+    .select-package {
+      display: block;
+      margin-top: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .form-card {
+      background: white;
+      border-radius: 18px;
+      padding: 35px;
+      box-shadow: 0 12px 40px rgba(16,29,48,.07);
+    }
+
+    .form-card h2 {
+      font-size: 27px;
+      margin: 0 0 8px;
+    }
+
+    .form-intro {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .selected-summary {
+      background: #F1F5E7;
+      border: 1px solid #DCE8BE;
+      border-radius: 12px;
+      padding: 17px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 25px;
+    }
+
+    .selected-summary small {
+      display: block;
+      color: #5D6B4B;
+      font-size: 11px;
+      margin-bottom: 4px;
+    }
+
+    .selected-summary strong {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 17px;
+    }
+
+    .selected-summary .summary-price {
+      font-size: 22px;
+      white-space: nowrap;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .field { margin-bottom: 18px; }
+
+    .field.full { grid-column: 1 / -1; }
+
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: white;
+      padding: 14px;
+      color: var(--navy);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(16,29,48,.07);
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .checkbox-row {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin: 8px 0 22px;
+      color: #566477;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .checkbox-row input {
+      width: 17px;
+      height: 17px;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .pay-button {
+      width: 100%;
+      background: var(--lime);
+      color: var(--navy);
+      border: 0;
+      border-radius: 10px;
+      padding: 17px 20px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .pay-button:hover { background: #C6F044; }
+    .pay-button:disabled { opacity: .55; cursor: not-allowed; }
+
+    .secure-note {
+      text-align: center;
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 14px;
+      line-height: 1.6;
+    }
+
+    .message {
+      display: none;
+      padding: 15px;
+      margin: 18px 0;
+      border-radius: 9px;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .message.error {
+      display: block;
+      color: var(--red);
+      background: #FFF0EF;
+      border: 1px solid #FFD0CC;
+    }
+
+    .message.success {
+      display: block;
+      color: var(--green);
+      background: #EAF8EF;
+      border: 1px solid #B9E5C8;
+    }
+
+    .access-panel {
+      display: none;
+      background: white;
+      border: 2px solid #A8D7B7;
+      border-radius: 16px;
+      padding: 30px;
+      margin-top: 25px;
+      text-align: center;
+    }
+
+    .access-panel h3 { margin-top: 0; }
+
+    .whatsapp-button {
+      display: inline-block;
+      background: #16834A;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 9px;
+      font-weight: 700;
+      margin-top: 12px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin: 35px 0;
+    }
+
+    .step {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid var(--border);
+    }
+
+    .step-number {
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 12px;
+      background: var(--navy);
+      color: var(--lime);
+      border-radius: 50%;
+      font-weight: 700;
+    }
+
+    .step strong {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 5px;
+    }
+
+    .step p {
+      font-size: 11px;
+      line-height: 1.6;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .footer {
+      background: var(--navy);
+      color: #C5CFDA;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .footer a { color: var(--lime); }
+
+    @media (max-width: 700px) {
+      .packages, .form-grid, .steps { grid-template-columns: 1fr; }
+      .form-card { padding: 23px 18px; }
+      .hero { padding: 50px 20px 70px; }
+      .hero h1 { letter-spacing: -1.5px; }
+      .package .description { min-height: 0; }
+    }
+  </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
-
-<header>
-  <div class="container nav">
-
-    <a href="index.html" class="logo">
-      MARKORA<span>.</span>
-    </a>
-
-    <nav class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="store.html">Marketplace</a>
-      <a href="services.html">Services</a>
-      <a href="startup-package.html">Startup Packages</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-
-    <a href="contact.html" class="nav-button">
-      Contact Us
-    </a>
-
-  </div>
-</header>
-
-<main>
-
-<!-- HERO -->
-
-<section class="hero">
-
-  <div class="container">
-
-    <div class="hero-content">
-
-      <div class="eyebrow">
-        MARKORA BUSINESS DEVELOPMENT
-      </div>
-
-      <h1>
-        Your business idea deserves a <span>real launch.</span>
-      </h1>
-
-      <p>
-        Whether you are starting from zero, building a startup
-        or preparing to grow an existing business, MARKORA helps
-        you move from ideas to practical business execution.
-      </p>
-
-      <a href="#packages" class="primary-button">
-        Explore Startup Packages →
-      </a>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- PACKAGES -->
-
-<section class="packages-section" id="packages">
-
-  <div class="container">
-
-    <div class="section-heading">
-
-      <div class="eyebrow">CHOOSE YOUR NEXT MOVE</div>
-
-      <h2>Business support for every stage.</h2>
-
-      <p>
-        Choose the level of support that matches your business
-        needs, goals and current stage.
-      </p>
-
-    </div>
-
-    <div class="packages-grid">
-
-      <!-- PACKAGE 1 -->
-
-      <div class="package-card">
-
-        <div class="package-label">
-          Start Here
-        </div>
-
-        <h3>Startup Clarity Session</h3>
-
-        <p class="package-description">
-          Get professional direction before investing time
-          and money into your business idea.
-        </p>
-
-        <div class="price">
-          R699
-          <small>/ once-off</small>
-        </div>
-
-        <hr class="package-divider">
-
-        <div class="includes-title">
-          WHAT'S INCLUDED
-        </div>
-
-        <ul class="features">
-          <li>30-minute business consultation</li>
-          <li>Discussion of your business idea</li>
-          <li>Identification of key opportunities</li>
-          <li>Practical next-step recommendations</li>
-          <li>Up to 7 days of limited WhatsApp follow-up</li>
-        </ul>
-
-        <a href="#" class="package-button"
-           onclick="orderPackage('Startup Clarity Session','R699');return false;">
-          Book Your Session →
-        </a>
-
-      </div>
-
-      <!-- PACKAGE 2 -->
-
-      <div class="package-card featured">
-
-        <div class="package-label">
-          Popular Choice
-        </div>
-
-        <h3>Startup Clarity Package</h3>
-
-        <p class="package-description">
-          Turn your idea into a clearer, more structured
-          business concept with a practical direction.
-        </p>
-
-        <div class="price">
-          R2,999
-          <small>/ once-off</small>
-        </div>
-
-        <hr class="package-divider">
-
-        <div class="includes-title">
-          WHAT'S INCLUDED
-        </div>
-
-        <ul class="features">
-          <li>Business discovery and assessment</li>
-          <li>Business model development</li>
-          <li>Target customer identification</li>
-          <li>Revenue model recommendations</li>
-          <li>Competitor and market positioning guidance</li>
-          <li>Startup action plan</li>
-        </ul>
-
-        <a href="#" class="package-button"
-           onclick="orderPackage('Startup Clarity Package','R2,999');return false;">
-          Get Started →
-        </a>
-
-      </div>
-
-      <!-- PACKAGE 3 -->
-
-      <div class="package-card">
-
-        <div class="package-label">
-          Build Your Foundation
-        </div>
-
-        <h3>Startup Launch Blueprint</h3>
-
-        <p class="package-description">
-          Get a more comprehensive business plan and
-          structured roadmap for launching your venture.
-        </p>
-
-        <div class="price">
-          R9,899
-          <small>/ once-off</small>
-        </div>
-
-        <hr class="package-divider">
-
-        <div class="includes-title">
-          WHAT'S INCLUDED
-        </div>
-
-        <ul class="features">
-          <li>Business strategy development</li>
-          <li>Business model and revenue planning</li>
-          <li>Market and competitor research</li>
-          <li>Customer and positioning strategy</li>
-          <li>Marketing and customer acquisition plan</li>
-          <li>Financial planning framework</li>
-          <li>Launch roadmap and action priorities</li>
-        </ul>
-
-        <a href="#" class="package-button"
-           onclick="orderPackage('Startup Launch Blueprint','R9,899');return false;">
-          Build My Blueprint →
-        </a>
-
-      </div>
-
-      <!-- PACKAGE 4 -->
-
-      <div class="package-card">
-
-        <div class="package-label">
-          Complete Business Support
-        </div>
-
-        <h3>Business Launch Package</h3>
-
-        <p class="package-description">
-          A more comprehensive business launch service
-          for entrepreneurs ready to build their presence.
-        </p>
-
-        <div class="price">
-          R24,999
-          <small>/ once-off</small>
-        </div>
-
-        <hr class="package-divider">
-
-        <div class="includes-title">
-          WHAT'S INCLUDED
-        </div>
-
-        <ul class="features">
-          <li>Business strategy and planning</li>
-          <li>Business model and positioning</li>
-          <li>Brand identity direction</li>
-          <li>Business website development</li>
-          <li>Business profile setup guidance</li>
-          <li>Digital presence planning</li>
-          <li>Marketing and launch strategy</li>
-          <li>Business launch action plan</li>
-        </ul>
-
-        <a href="#" class="package-button"
-           onclick="orderPackage('Business Launch Package','R24,999');return false;">
-          Launch My Business →
-        </a>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- PROCESS -->
-
-<section>
-
-  <div class="container">
-
-    <div class="section-heading">
-
-      <div class="eyebrow">HOW IT WORKS</div>
-
-      <h2>From your first conversation to your next milestone.</h2>
-
-      <p>
-        A straightforward process designed to help you
-        understand your needs and move forward.
-      </p>
-
-    </div>
-
-    <div class="process-grid">
-
-      <div class="process-card">
-        <div class="process-number">01</div>
-        <h3>Choose Your Package</h3>
-        <p>
-          Select the business support option that best
-          matches your goals.
-        </p>
-      </div>
-
-      <div class="process-card">
-        <div class="process-number">02</div>
-        <h3>Contact MARKORA</h3>
-        <p>
-          Tell us about your business, expectations
-          and the support you need.
-        </p>
-      </div>
-
-      <div class="process-card">
-        <div class="process-number">03</div>
-        <h3>Confirm & Pay</h3>
-        <p>
-          Review the scope, payment terms and project
-          requirements before work begins.
-        </p>
-      </div>
-
-      <div class="process-card">
-        <div class="process-number">04</div>
-        <h3>Build & Execute</h3>
-        <p>
-          Work with MARKORA to complete the agreed
-          business development deliverables.
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- WHO WE HELP -->
-
-<section class="audience-section">
-
-  <div class="container">
-
-    <div class="section-heading">
-
-      <div class="eyebrow">WHO WE SUPPORT</div>
-
-      <h2>Built for people who want to build something.</h2>
-
-      <p>
-        Our packages are designed for different business
-        journeys and levels of experience.
-      </p>
-
-    </div>
-
-    <div class="audience-grid">
-
-      <div class="audience-card">
-        <h3>First-Time Entrepreneurs</h3>
-        <p>
-          People with business ideas who need direction
-          and a practical starting point.
-        </p>
-      </div>
-
-      <div class="audience-card">
-        <h3>Students & Graduates</h3>
-        <p>
-          Young entrepreneurs looking to turn skills,
-          knowledge and ideas into businesses.
-        </p>
-      </div>
-
-      <div class="audience-card">
-        <h3>Startups</h3>
-        <p>
-          Early-stage businesses that need stronger
-          structure, positioning and planning.
-        </p>
-      </div>
-
-      <div class="audience-card">
-        <h3>Small Businesses</h3>
-        <p>
-          Business owners looking to improve their
-          operations and digital presence.
-        </p>
-      </div>
-
-      <div class="audience-card">
-        <h3>Side Hustlers</h3>
-        <p>
-          People who want to turn a side project
-          into a more structured business.
-        </p>
-      </div>
-
-      <div class="audience-card">
-        <h3>Growing Entrepreneurs</h3>
-        <p>
-          Business owners preparing for new markets,
-          customers and opportunities.
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- FAQ -->
-
-<section>
-
-  <div class="container">
-
-    <div class="section-heading">
-
-      <div class="eyebrow">FREQUENTLY ASKED QUESTIONS</div>
-
-      <h2>Before you get started.</h2>
-
-    </div>
-
-    <div class="faq-list">
-
-      <div class="faq-item">
-        <h3>1. Do I need an existing business?</h3>
-        <p>
-          No. You can approach MARKORA with just an idea.
-          We can help you assess it and identify practical
-          steps towards building a business.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h3>2. Can I work with MARKORA from outside South Africa?</h3>
-        <p>
-          Yes. We can discuss remote business consulting
-          and digital project delivery. Service availability,
-          payment methods and project arrangements will be
-          confirmed before engagement.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h3>3. How do I pay?</h3>
-        <p>
-          Contact us to confirm the payment method and
-          payment instructions for your selected package.
-          Do not send money to unverified personal accounts.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h3>4. Does the package guarantee business success?</h3>
-        <p>
-          No. MARKORA provides business development support,
-          planning and agreed deliverables. Business results
-          depend on execution, market conditions and other factors.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h3>5. Can I request a customised package?</h3>
-        <p>
-          Yes. If your project requires support beyond the
-          listed packages, contact us to discuss a customised scope.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h3>6. Do I pay before work begins?</h3>
-        <p>
-          The project scope, deposit or payment schedule will
-          be agreed in writing. Work begins after the agreed
-          initial payment has been received.
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- FINAL CTA -->
-
-<section class="cta">
-
-  <div class="container">
-
-    <div class="eyebrow">YOUR NEXT MOVE STARTS HERE</div>
-
-    <h2>Stop postponing your business idea.</h2>
-
+  <header class="topbar">
+    <a class="brand" href="index.html">MARKORA<span>.</span></a>
+    <a class="top-link" href="contact.html">Need help? Contact us</a>
+  </header>
+
+  <section class="hero">
+    <span class="eyebrow">Business growth starts here</span>
+    <h1>Stop planning forever.<br><span>Start building.</span></h1>
     <p>
-      Let's discuss your idea, identify what you need
-      and choose a practical way forward.
+      Practical business support for founders who are serious about turning
+      ideas into real businesses. Choose your package, submit your project
+      details and secure your onboarding.
     </p>
+  </section>
 
-    <a href="contact.html" class="primary-button">
-      Contact MARKORA →
-    </a>
+  <main class="container">
 
-  </div>
+    <div class="section-heading">
+      <h2>Choose your package</h2>
+      <p>Select the level of support that matches your business needs.</p>
+    </div>
 
-</section>
+    <section class="packages" id="packages">
 
-</main>
+      <article class="package selected" data-id="clarity-session"
+        data-name="Startup Clarity Session" data-price="699">
+        <h3>Startup Clarity Session</h3>
+        <p class="description">For people who need direction before taking their next business step.</p>
+        <div class="price">R699</div>
+        <ul>
+          <li>30-minute strategy consultation</li>
+          <li>Discuss your idea or business challenge</li>
+          <li>Practical next-step recommendations</li>
+          <li>Limited WhatsApp follow-up for up to 7 days</li>
+        </ul>
+        <span class="select-package">Select this package →</span>
+      </article>
 
-<!-- FOOTER -->
+      <article class="package" data-id="clarity-package"
+        data-name="Startup Clarity Package" data-price="2999">
+        <h3>Startup Clarity Package</h3>
+        <p class="description">For early-stage founders who need a clearer business direction.</p>
+        <div class="price">R2,999</div>
+        <ul>
+          <li>Business idea assessment</li>
+          <li>Business model guidance</li>
+          <li>Target customer definition</li>
+          <li>Positioning and action recommendations</li>
+        </ul>
+        <span class="select-package">Select this package →</span>
+      </article>
 
-<footer>
+      <article class="package" data-id="launch-blueprint"
+        data-name="Startup Launch Blueprint" data-price="9899">
+        <h3>Startup Launch Blueprint</h3>
+        <p class="description">For founders preparing to launch a structured business.</p>
+        <div class="price">R9,899</div>
+        <ul>
+          <li>Business concept and positioning</li>
+          <li>Business model and revenue planning</li>
+          <li>Customer and market strategy</li>
+          <li>Practical launch roadmap</li>
+        </ul>
+        <span class="select-package">Select this package →</span>
+      </article>
 
-  <div class="container">
+      <article class="package" data-id="business-launch"
+        data-name="Business Launch Package" data-price="24999">
+        <h3>Business Launch Package</h3>
+        <p class="description">For founders seeking more comprehensive launch support.</p>
+        <div class="price">R24,999</div>
+        <ul>
+          <li>Business strategy and positioning</li>
+          <li>Business model development</li>
+          <li>Brand and launch direction</li>
+          <li>Website and digital presence planning</li>
+          <li>Structured launch action plan</li>
+        </ul>
+        <span class="select-package">Select this package →</span>
+      </article>
 
-    <div class="footer-content">
+    </section>
 
-      <div>
-        <a href="index.html" class="logo">
-          MARKORA<span>.</span>
+    <section class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <strong>Choose your package</strong>
+        <p>Select the service that fits your current business needs.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <strong>Submit your details and pay</strong>
+        <p>Complete your project brief and pay securely through Paystack.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <strong>Unlock onboarding</strong>
+        <p>After payment verification, receive your private WhatsApp access.</p>
+      </div>
+    </section>
+
+    <section class="form-card" id="application">
+      <h2>Client onboarding</h2>
+      <p class="form-intro">
+        Tell us about yourself and your business. Your details help us understand
+        your needs before we begin. Payment is required to unlock the private
+        WhatsApp onboarding channel.
+      </p>
+
+      <div class="selected-summary">
+        <div>
+          <small>YOUR SELECTED PACKAGE</small>
+          <strong id="summary-name">Startup Clarity Session</strong>
+        </div>
+        <strong class="summary-price" id="summary-price">R699</strong>
+      </div>
+
+      <form id="clientForm">
+        <input type="hidden" id="packageId" name="package_id" value="clarity-session">
+
+        <div class="form-grid">
+
+          <div class="field">
+            <label for="firstName">First name *</label>
+            <input id="firstName" name="first_name" required maxlength="80" autocomplete="given-name">
+          </div>
+
+          <div class="field">
+            <label for="lastName">Last name *</label>
+            <input id="lastName" name="last_name" required maxlength="80" autocomplete="family-name">
+          </div>
+
+          <div class="field">
+            <label for="email">Email address *</label>
+            <input id="email" name="email" type="email" required maxlength="180" autocomplete="email">
+          </div>
+
+          <div class="field">
+            <label for="phone">WhatsApp number *</label>
+            <input id="phone" name="phone" type="tel" required maxlength="30"
+              placeholder="+27..." autocomplete="tel">
+          </div>
+
+          <div class="field">
+            <label for="country">Country *</label>
+            <input id="country" name="country" required maxlength="80" value="South Africa">
+          </div>
+
+          <div class="field">
+            <label for="businessName">Business or project name *</label>
+            <input id="businessName" name="business_name" required maxlength="120"
+              placeholder="Enter your business or proposed name">
+          </div>
+
+          <div class="field">
+            <label for="stage">What stage are you at? *</label>
+            <select id="stage" name="business_stage" required>
+              <option value="">Select your stage</option>
+              <option value="Idea stage">I have an idea</option>
+              <option value="Planning stage">I am planning my business</option>
+              <option value="Recently launched">I recently launched</option>
+              <option value="Operating business">My business is operating</option>
+              <option value="Growing business">I want to grow an existing business</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="industry">Industry *</label>
+            <select id="industry" name="industry" required>
+              <option value="">Select industry</option>
+              <option>Technology</option>
+              <option>Retail and e-commerce</option>
+              <option>Food and hospitality</option>
+              <option>Fashion and beauty</option>
+              <option>Professional services</option>
+              <option>Education and training</option>
+              <option>Transport and logistics</option>
+              <option>Finance</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="brief">Describe your business and what you need help with *</label>
+            <textarea id="brief" name="project_brief" required minlength="20"
+              maxlength="3000"
+              placeholder="Tell us what you are building, who your customers are, what you want to achieve and what support you need."></textarea>
+          </div>
+
+          <div class="field full">
+            <label for="goal">What is your main goal? *</label>
+            <select id="goal" name="main_goal" required>
+              <option value="">Select your main goal</option>
+              <option value="Start a new business">Start a new business</option>
+              <option value="Develop a business model">Develop a business model</option>
+              <option value="Build a brand">Build a brand</option>
+              <option value="Launch a website or online store">Launch a website or online store</option>
+              <option value="Attract customers and generate sales">Attract customers and generate sales</option>
+              <option value="Grow an existing business">Grow an existing business</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="consent" required>
+          <span>
+            I confirm that the information I have provided is accurate. I agree
+            that MARKORA may use these details to process my enquiry, payment
+            and service onboarding. I have read the
+            <a href="privacy.html" target="_blank"><u>Privacy Policy</u></a>.
+          </span>
+        </label>
+
+        <div id="message" class="message" role="alert"></div>
+
+        <button type="submit" class="pay-button" id="payButton">
+          Continue to secure payment →
+        </button>
+
+        <p class="secure-note">
+          Secure payment is processed through Paystack. MARKORA does not collect
+          or store your card number or CVV on this website.
+        </p>
+      </form>
+
+      <div id="accessPanel" class="access-panel">
+        <h3>Payment confirmed</h3>
+        <p>
+          Your payment has been verified. Your private onboarding access is now available.
+        </p>
+        <a id="whatsappAccess" class="whatsapp-button" href="#" target="_blank" rel="noopener">
+          Continue to WhatsApp onboarding →
         </a>
-
-        <p>Business moves here.</p>
+        <p class="secure-note">
+          Keep your payment reference for your records.
+        </p>
       </div>
 
-      <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="store.html">Marketplace</a>
-        <a href="services.html">Services</a>
-        <a href="startup-package.html">Startup Packages</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-      </div>
+    </section>
 
-    </div>
+  </main>
 
-    <div class="footer-bottom">
-      © <span id="year"></span> MARKORA Business Commerce. All rights reserved.
-    </div>
+  <footer class="footer">
+    <strong>MARKORA BUSINESS COMMERCE</strong><br>
+    Business moves here.<br>
+    <a href="mailto:hello@studentstartupstudio.com">hello@studentstartupstudio.com</a><br>
+    © <span id="year"></span> MARKORA. All rights reserved.
+  </footer>
 
-  </div>
+  <script>
+    /*
+      IMPORTANT:
+      Replace these two URLs with your deployed Supabase Edge Function URLs.
 
-</footer>
+      Never put your Paystack SECRET KEY in this file.
+      The backend must create and verify all Paystack transactions.
+    */
 
-<script>
+    const CONFIG = {
+      startPaymentURL:
+        "https://YOUR_PROJECT_REF.supabase.co/functions/v1/start-markora-checkout",
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+      verifyPaymentURL:
+        "https://YOUR_PROJECT_REF.supabase.co/functions/v1/verify-markora-payment"
+    };
 
-function orderPackage(packageName, packagePrice) {
+    const packages = document.querySelectorAll(".package");
+    const summaryName = document.getElementById("summary-name");
+    const summaryPrice = document.getElementById("summary-price");
+    const packageIdInput = document.getElementById("packageId");
+    const form = document.getElementById("clientForm");
+    const payButton = document.getElementById("payButton");
+    const messageBox = document.getElementById("message");
+    const accessPanel = document.getElementById("accessPanel");
 
-  const phoneNumber = "27721526683";
+    let selectedPackage = {
+      id: "clarity-session",
+      name: "Startup Clarity Session",
+      price: 699
+    };
 
-  const message =
-`Hello MARKORA,
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-I am interested in the following business package:
+    function formatPrice(amount) {
+      return "R" + Number(amount).toLocaleString("en-ZA");
+    }
 
-Package: ${packageName}
-Price: ${packagePrice}
+    function showMessage(text, type) {
+      messageBox.textContent = text;
+      messageBox.className = "message " + type;
+    }
 
-Please provide more information about the process, deliverables and payment arrangements.
+    function clearMessage() {
+      messageBox.textContent = "";
+      messageBox.className = "message";
+    }
 
-Thank you.`;
+    packages.forEach(card => {
+      card.addEventListener("click", () => {
+        packages.forEach(item => item.classList.remove("selected"));
+        card.classList.add("selected");
 
-  const url =
-    "https://wa.me/" + phoneNumber +
-    "?text=" + encodeURIComponent(message);
+        selectedPackage = {
+          id: card.dataset.id,
+          name: card.dataset.name,
+          price: Number(card.dataset.price)
+        };
 
-  window.open(url, "_blank");
+        summaryName.textContent = selectedPackage.name;
+        summaryPrice.textContent = formatPrice(selectedPackage.price);
+        packageIdInput.value = selectedPackage.id;
 
-}
+        clearMessage();
+        document.getElementById("application").scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+      });
+    });
 
-</script>
+    function getCustomerDetails() {
+      const data = new FormData(form);
+
+      return {
+        first_name: String(data.get("first_name") || "").trim(),
+        last_name: String(data.get("last_name") || "").trim(),
+        email: String(data.get("email") || "").trim(),
+        phone: String(data.get("phone") || "").trim(),
+        country: String(data.get("country") || "").trim(),
+        business_name: String(data.get("business_name") || "").trim(),
+        business_stage: String(data.get("business_stage") || ""),
+        industry: String(data.get("industry") || ""),
+        project_brief: String(data.get("project_brief") || "").trim(),
+        main_goal: String(data.get("main_goal") || "")
+      };
+    }
+
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      clearMessage();
+
+      if (!form.reportValidity()) return;
+
+      if (CONFIG.startPaymentURL.includes("YOUR_PROJECT_REF")) {
+        showMessage(
+          "Payment setup is not complete yet. Please contact MARKORA while secure checkout is being configured.",
+          "error"
+        );
+        return;
+      }
+
+      payButton.disabled = true;
+      payButton.textContent = "Preparing secure checkout...";
+
+      try {
+        const payload = {
+          package_id: selectedPackage.id,
+          customer: getCustomerDetails(),
+          callback_url: window.location.origin + window.location.pathname
+        };
+
+        const response = await fetch(CONFIG.startPaymentURL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        const result = await response.json();
+
+        if (!response.ok || !result.authorization_url) {
+          throw new Error(result.message || "Unable to start payment. Please try again.");
+        }
+
+        // The server creates the Paystack transaction and returns its hosted URL.
+        window.location.href = result.authorization_url;
+
+      } catch (error) {
+        showMessage(
+          error.message || "Something went wrong. Please try again.",
+          "error"
+        );
+        payButton.disabled = false;
+        payButton.textContent = "Continue to secure payment →";
+      }
+    });
+
+    async function verifyPaymentOnReturn() {
+      const params = new URLSearchParams(window.location.search);
+      const reference = params.get("reference") || params.get("trxref");
+
+      if (!reference) return;
+
+      // Remove the payment reference from the visible URL after reading it.
+      window.history.replaceState({}, document.title, window.location.pathname);
+
+      form.style.display = "none";
+      document.querySelector(".selected-summary").style.display = "none";
+      payButton.disabled = true;
+      payButton.textContent = "Verifying your payment...";
+
+      showMessage("Please wait while we securely verify your payment.", "success");
+
+      if (CONFIG.verifyPaymentURL.includes("YOUR_PROJECT_REF")) {
+        showMessage(
+          "Payment verification has not been configured. Your payment must be checked before WhatsApp access can be provided. Please contact MARKORA.",
+          "error"
+        );
+        return;
+      }
+
+      try {
+        const response = await fetch(CONFIG.verifyPaymentURL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ reference: reference })
+        });
+
+        const result = await response.json();
+
+        if (!response.ok || result.status !== "success" || !result.whatsapp_url) {
+          throw new Error(
+            result.message ||
+            "We could not confirm this payment. WhatsApp access has not been unlocked."
+          );
+        }
+
+        // Only a server-verified response may unlock the WhatsApp link.
+        // The backend must never return whatsapp_url for an unpaid order.
+        messageBox.className = "message";
+        messageBox.style.display = "none";
+
+        accessPanel.style.display = "block";
+        document.getElementById("whatsappAccess").href = result.whatsapp_url;
+
+        accessPanel.scrollIntoView({
+          behavior: "smooth",
+          block: "center"
+        });
+
+      } catch (error) {
+        showMessage(
+          error.message || "Payment verification failed. Please contact MARKORA with your payment reference.",
+          "error"
+        );
+        form.style.display = "block";
+        payButton.disabled = false;
+        payButton.textContent = "Continue to secure payment →";
+      }
+    }
+
+    verifyPaymentOnReturn();
+  </script>
 
 </body>
 </html>
